@@ -46,6 +46,18 @@
       "addedOn": "2026-03-30",
       "questionCount": 10,
       "difficulty": "E-M"
+    },
+    {
+      "sectionId": "qs-quick-review",
+      "type": "question-set",
+      "title": "Quick Review: PM Fundamentals",
+      "description": "5 rapid-fire questions covering core PM concepts across all content areas",
+      "dataFile": "data/guides/are-pm/qs-quick-review.json",
+      "order": 5,
+      "status": "active",
+      "addedOn": "2026-03-30",
+      "questionCount": 5,
+      "difficulty": "E-M"
     }
   ]
 }

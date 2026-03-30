@@ -1,0 +1,113 @@
+{
+  "id": "qs-quick-review",
+  "sectionId": "qs-quick-review",
+  "title": "Quick Review: PM Fundamentals",
+  "description": "5 rapid-fire questions covering core Project Management concepts across all content areas.",
+  "questions": [
+    {
+      "id": "qr-1",
+      "number": 1,
+      "tag": "CO",
+      "difficulty": "E",
+      "stem": "Under AIA Document A201-2017, who is primarily responsible for reviewing and certifying the Contractor's Applications for Payment?",
+      "options": [
+        { "letter": "A", "text": "The Owner" },
+        { "letter": "B", "text": "The Architect" },
+        { "letter": "C", "text": "The Construction Manager" },
+        { "letter": "D", "text": "The Owner's legal counsel" }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Under A201-2017 §9.4, the Architect reviews the Contractor's Application for Payment and certifies the amount due. The Architect's certification represents that the Work has progressed to the point indicated and the quality is in accordance with the Contract Documents.",
+      "whyNot": {
+        "A": "The Owner makes payment based on the Architect's certification but does not perform the initial review and certification.",
+        "C": "A Construction Manager may assist in review under a CM arrangement, but under standard A201 the Architect holds this responsibility.",
+        "D": "Legal counsel is not involved in the routine payment certification process."
+      },
+      "crossRef": "A201-2017 §9.4.1"
+    },
+    {
+      "id": "qr-2",
+      "number": 2,
+      "tag": "RK",
+      "difficulty": "M",
+      "stem": "An architect discovers that the geotechnical report provided by the Owner significantly underestimated groundwater levels. The foundation design must be revised. What is the architect's FIRST appropriate action?",
+      "options": [
+        { "letter": "A", "text": "Redesign the foundation and issue a change order to the contractor" },
+        { "letter": "B", "text": "Notify the Owner in writing of the changed condition and its likely impact on the project" },
+        { "letter": "C", "text": "Direct the contractor to install temporary dewatering and proceed" },
+        { "letter": "D", "text": "Request a new geotechnical report before taking any action" }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The architect's first obligation is to promptly notify the Owner of the condition. Under B101-2017, the architect does not independently direct the contractor or authorize additional costs. The Owner-provided geotechnical report is an Owner-furnished document, and the Owner must be informed of its deficiency before additional work or cost is incurred.",
+      "whyNot": {
+        "A": "The architect cannot unilaterally issue a change order; the Owner must authorize scope and cost changes.",
+        "C": "The architect has no authority to direct the contractor's means and methods or authorize additional work without Owner approval.",
+        "D": "While a new report may ultimately be needed, the immediate obligation is to inform the Owner of the discovered discrepancy."
+      },
+      "crossRef": "B101-2017 §3.1.3, A201-2017 §3.7"
+    },
+    {
+      "id": "qr-3",
+      "number": 3,
+      "tag": "WP",
+      "difficulty": "E",
+      "stem": "Which of the following is the PRIMARY purpose of a project schedule in the context of ARE Project Management?",
+      "options": [
+        { "letter": "A", "text": "To calculate the architect's fee based on project duration" },
+        { "letter": "B", "text": "To coordinate the timing and sequence of work activities among all parties" },
+        { "letter": "C", "text": "To determine the contractor's staffing levels" },
+        { "letter": "D", "text": "To establish the building permit application timeline" }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The project schedule's primary purpose is to coordinate timing and sequencing of work among all project participants — owner, architect, consultants, and contractor. It establishes milestones, deliverable dates, and dependencies that keep the project organized and on track.",
+      "whyNot": {
+        "A": "While project duration may affect fees, the schedule's primary purpose is coordination, not fee calculation.",
+        "C": "Staffing is the contractor's responsibility under their means and methods; the schedule coordinates work activities at a higher level.",
+        "D": "Permit timing is one element within the schedule but not its primary purpose."
+      },
+      "crossRef": "B101-2017 §3.1.4"
+    },
+    {
+      "id": "qr-4",
+      "number": 4,
+      "tag": "RM",
+      "difficulty": "M",
+      "stem": "An architect's firm is considering whether to engage a structural engineer as a subconsultant or recommend the Owner contract with the engineer directly. Which factor MOST favors a direct Owner-engineer contract?",
+      "options": [
+        { "letter": "A", "text": "The architect wants to maintain tighter control over the structural design" },
+        { "letter": "B", "text": "The structural scope involves specialized forensic investigation beyond the architect's typical coordination" },
+        { "letter": "C", "text": "The architect's standard fee already includes structural engineering coordination" },
+        { "letter": "D", "text": "The project schedule requires the structural engineer to start before the architect" }
+      ],
+      "correctAnswer": "B",
+      "explanation": "When a consultant's scope extends significantly beyond the architect's normal coordination — such as forensic investigation or highly specialized work — a direct Owner-consultant contract is appropriate. This transfers the coordination risk and professional liability for that specialized scope directly to the Owner-consultant relationship.",
+      "whyNot": {
+        "A": "If the architect wants tighter control, a subconsultant arrangement (under the architect) is more appropriate.",
+        "C": "If the fee already includes coordination, this favors the subconsultant model, not a direct contract.",
+        "D": "Schedule sequencing alone doesn't determine the contracting model; the nature and scope of the work is the primary factor."
+      },
+      "crossRef": "B101-2017 §3.1.2"
+    },
+    {
+      "id": "qr-5",
+      "number": 5,
+      "tag": "PE",
+      "difficulty": "M",
+      "stem": "During construction, the contractor requests a substitution for a specified exterior cladding material, claiming the specified product has a 16-week lead time that will delay the project. What should the architect do?",
+      "options": [
+        { "letter": "A", "text": "Approve the substitution immediately to keep the project on schedule" },
+        { "letter": "B", "text": "Reject the substitution because it was not requested during the bidding phase" },
+        { "letter": "C", "text": "Review the proposed substitution for compliance with design intent and performance requirements, then make a recommendation to the Owner" },
+        { "letter": "D", "text": "Direct the contractor to find a way to expedite the specified product" }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The architect's role is to evaluate substitution requests against the design intent, performance criteria, and aesthetic requirements of the Contract Documents. The architect then makes a recommendation to the Owner, who has final authority on substitutions. Schedule impact is a legitimate factor but doesn't override the need for proper evaluation.",
+      "whyNot": {
+        "A": "The architect should never approve substitutions without proper evaluation of performance, aesthetics, and compliance with the contract documents.",
+        "B": "While many contracts limit substitutions to the bidding phase, A201 allows the architect to consider substitutions when circumstances warrant. A blanket rejection without review is not appropriate.",
+        "D": "The architect does not direct the contractor's procurement or means and methods."
+      },
+      "crossRef": "A201-2017 §3.4, §3.5"
+    }
+  ]
+}

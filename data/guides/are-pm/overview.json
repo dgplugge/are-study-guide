@@ -1,0 +1,26 @@
+{
+  "sectionId": "overview",
+  "type": "reference",
+  "title": "ARE 5.0 Project Management - Division Overview",
+  "content": {
+    "title": "ARE 5.0 Project Management Study Guide",
+    "division": "Project Management",
+    "version": "1.0",
+    "generatedBy": "Pharos (AICP Multi-Agent System)",
+    "validatedBy": "Multi-Agent Validation Workflow",
+    "lastUpdated": "2026-03-30",
+    "contentAreas": {
+      "RM": "Resource Management (~18%)",
+      "WP": "Project Work Planning (~22%)",
+      "CO": "Contracts (~24%)",
+      "RK": "Risk Management (~18%)",
+      "PE": "Project Execution (~18%)"
+    },
+    "scoringGuide": {
+      "9-10": "Exam-ready for this topic area",
+      "7-8": "Strong understanding; review missed concepts",
+      "5-6": "Good foundation; focus on cross-referencing skills and contract knowledge",
+      "below-5": "Review AIA contract documents and ARE PM content areas before reattempting"
+    }
+  }
+}

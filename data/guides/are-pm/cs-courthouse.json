@@ -1,0 +1,365 @@
+{
+  "id": "cs2",
+  "number": 2,
+  "title": "Historic Courthouse Adaptive Reuse",
+  "subtitle": "The Whitfield Center",
+  "difficulty": "M-H",
+  "focusAreas": [
+    "Risk management",
+    "Unforeseen conditions",
+    "Owner communication"
+  ],
+  "scenario": "<h3>Project Overview</h3><p><strong>Preservation Design Associates (PDA)</strong>, a 15-person firm specializing in historic preservation and adaptive reuse, has been engaged by <strong>Whitfield County</strong> to renovate and repurpose the <strong>1928 Whitfield County Courthouse</strong> into a mixed-use civic building. The project, known as <strong>\"The Whitfield Center,\"</strong> includes:</p><ul><li><strong>Ground floor</strong>: County clerk's office (retained) + new public cafe and gallery space</li><li><strong>Second floor</strong>: Conversion of former courtrooms into co-working / incubator suites</li><li><strong>Third floor</strong>: County administrative offices (modernized)</li><li><strong>Basement</strong>: New mechanical plant, IT infrastructure, and archive storage</li><li><strong>Exterior</strong>: Restoration of limestone facade, windows, and terra cotta ornament</li></ul><p>The building is listed on the <strong>National Register of Historic Places</strong> and is located within a <strong>local historic district</strong>, meaning all exterior modifications require approval from the <strong>Historic Preservation Commission (HPC)</strong>.</p><h3>Key Team Members at PDA</h3><ul><li><strong>Alan Whitford, FAIA</strong> - Principal / Preservation Specialist</li><li><strong>Rachel Dunn</strong> - Project Manager (your role)</li><li><strong>Carlos Medina</strong> - Project Architect</li><li>One preservation technician - Field documentation</li></ul><h3>Consultants</h3><ul><li><strong>Heritage Structural</strong> - Structural engineering (specializing in historic masonry)</li><li><strong>Apex MEP</strong> - Mechanical, Electrical, Plumbing</li><li><strong>Conservator Inc.</strong> - Material conservation (stone, terra cotta)</li><li><strong>Code Red Consulting</strong> - Code and accessibility compliance</li></ul><h3>Contractor</h3><ul><li><strong>Landmark Builders, Inc.</strong> - General Contractor (selected via qualifications-based selection per county procurement requirements)</li></ul><h3>Project Timeline</h3><table><tr><th>Milestone</th><th>Date</th></tr><tr><td>Design start</td><td>April 1, 2024</td></tr><tr><td>HPC Design Review (exterior)</td><td>August 12, 2024 - Approved with conditions</td></tr><tr><td>SD completion</td><td>June 15, 2024</td></tr><tr><td>DD completion</td><td>October 30, 2024</td></tr><tr><td>CD completion</td><td>March 7, 2025</td></tr><tr><td>Permit issuance</td><td>April 14, 2025</td></tr><tr><td>Construction start</td><td>May 5, 2025</td></tr><tr><td>Substantial Completion target</td><td>May 1, 2026</td></tr><tr><td>Total construction duration</td><td>52 weeks</td></tr></table><h3>Project Budget</h3><ul><li><strong>Construction budget</strong>: $8,400,000</li><li><strong>Funded by</strong>: County capital bond ($6,000,000) + State Historic Tax Credit ($1,500,000) + Federal Historic Tax Credit ($900,000)</li><li><strong>Tax credit compliance</strong> is administered through the <strong>State Historic Preservation Office (SHPO)</strong> and requires adherence to the <strong>Secretary of the Interior's Standards for Rehabilitation</strong></li></ul><h3>Current Situation (September 2025)</h3><p>It is <strong>September 2025</strong> - roughly 18 weeks into construction. Three significant issues have emerged:</p><ol><li><strong>Concealed structural damage</strong>: During selective demolition of the second-floor courtroom partitions, the contractor discovered extensive <strong>termite damage and wood rot</strong> in the structural timber floor framing. Heritage Structural estimates that <strong>40% of the second-floor timber joists require sistering or replacement</strong>.</li><li><strong>HPC conflict</strong>: <strong>12 of 47 original wood windows</strong> are deteriorated beyond repair. The HPC-approved design called for restoration of all original windows. Replacing these 12 windows with historically compatible replicas requires <strong>returning to the HPC for amended approval</strong>.</li><li><strong>Tax credit risk</strong>: The SHPO reviewer has flagged a concern that the proposed co-working buildout on the second floor may not meet the Secretary of the Interior's Standards because the new partition layout \"obscures the historic character of the original courtroom volume.\" The <strong>$2.4M in combined tax credits</strong> could be at risk.</li></ol>",
+  "documents": [
+    {
+      "id": "cs2-docA",
+      "title": "Document A: Owner-Architect Agreement + Consultant Structure",
+      "subtitle": "AIA Document B101-2017 (Modified for Public Projects)",
+      "content": "<p><strong>Date of Agreement:</strong> February 15, 2024<br><strong>Owner:</strong> Whitfield County Board of Commissioners<br><strong>Architect:</strong> Preservation Design Associates, Inc.</p><h4>Article 2 - Architect's Responsibilities (Selected)</h4><p>&sect; 2.3 The Architect shall coordinate its services with those provided by the Owner and the Owner's consultants, including but not limited to the geotechnical engineer, environmental consultant, and hazardous materials surveyor retained directly by the Owner.</p><p>&sect; 2.6 The Architect shall review applicable codes and historic preservation standards, including the <strong>Secretary of the Interior's Standards for Rehabilitation</strong>, and shall advise the Owner when proposed modifications may affect eligibility for historic tax credits.</p><p>&sect; 2.7 The Architect shall attend all Historic Preservation Commission hearings related to the project and shall prepare presentation materials for such hearings.</p><h4>Article 3 - Additional Services (Selected)</h4><p>&sect; 3.2 Additional Services:</p><ul><li>Hazardous Materials Abatement Design (Not Designated - Owner's consultant)</li><li><strong>Conditions Assessment beyond visual survey (Designated - hourly rates)</strong></li><li><strong>Redesign necessitated by unforeseen concealed conditions (Designated - hourly rates)</strong></li><li>SHPO / Tax Credit Application Preparation (Included in Basic Services)</li><li>Furniture, Fixtures &amp; Equipment Design (Not Designated)</li></ul><h4>Article 5 - Compensation</h4><p>&sect; 5.1 Basic Services compensation: <strong>Stipulated Sum of $520,000</strong></p><table><tr><th>Phase</th><th>%</th><th>Amount</th></tr><tr><td>Schematic Design</td><td>15%</td><td>$78,000</td></tr><tr><td>Design Development</td><td>25%</td><td>$130,000</td></tr><tr><td>Construction Documents</td><td>35%</td><td>$182,000</td></tr><tr><td>Bidding / Negotiation</td><td>5%</td><td>$26,000</td></tr><tr><td>Construction Administration</td><td>20%</td><td>$104,000</td></tr></table><p>&sect; 5.2 Additional Services: Hourly rates</p><table><tr><th>Personnel</th><th>Rate</th></tr><tr><td>Principal / Preservation Specialist</td><td>$225/hr</td></tr><tr><td>Project Manager</td><td>$175/hr</td></tr><tr><td>Project Architect</td><td>$155/hr</td></tr><tr><td>Preservation Technician</td><td>$110/hr</td></tr></table><h4>Article 7 - Owner's Responsibilities (Selected)</h4><p>&sect; 7.1 The Owner shall furnish all existing building documentation, including original construction drawings if available.</p><p>&sect; 7.2 The Owner shall retain and pay for the services of a <strong>hazardous materials consultant</strong> to survey and identify asbestos, lead paint, and other hazardous materials prior to construction.</p><p>&sect; 7.3 The Owner shall provide access to the building for the Architect's investigations during the design phase. <strong>The Owner acknowledges that visual inspections of concealed conditions have inherent limitations and that additional conditions may be discovered during construction.</strong></p><h4>Consultant Fee Structure (Subconsultants to PDA)</h4><table><tr><th>Consultant</th><th>Contract Type</th><th>Fee</th><th>Status</th></tr><tr><td>Heritage Structural</td><td>Fixed Fee</td><td>$64,000</td><td>$48,200 billed to date</td></tr><tr><td>Apex MEP</td><td>Fixed Fee</td><td>$78,000</td><td>$58,500 billed to date</td></tr><tr><td>Conservator Inc.</td><td>Hourly (NTE $45,000)</td><td>$45,000 cap</td><td>$31,200 billed to date</td></tr><tr><td>Code Red Consulting</td><td>Fixed Fee</td><td>$22,000</td><td>$22,000 complete</td></tr></table>"
+    },
+    {
+      "id": "cs2-docB",
+      "title": "Document B: Contractor's Change Proposal - PCO-004",
+      "subtitle": "Landmark Builders, Inc. - September 8, 2025",
+      "content": "<h4>Description of Changed Condition</h4><p>During selective demolition of non-historic partitions on the second floor (as directed by CD drawing A-201, Demolition Plan), concealed structural timber framing was exposed revealing:</p><ul><li>Extensive termite damage to floor joists in Bays C through G (approximately 40% of second-floor framing)</li><li>Wood rot at joist pockets where timbers bear on exterior masonry walls (moisture infiltration over decades)</li><li>Evidence of prior undocumented repair patches (non-original lumber) in Bays D and E</li></ul><p><strong>Heritage Structural's supplemental report (August 29, 2025)</strong> recommends:</p><ul><li>Full sistering of 18 joists with engineered lumber</li><li>Replacement of 6 joists that are structurally compromised beyond repair</li><li>New steel bearing plates at 12 joist pocket locations</li><li>Temporary shoring of second floor during all remediation work</li></ul><h4>Cost Breakdown</h4><table><tr><th>Item</th><th>Quantity</th><th>Unit Cost</th><th>Total</th></tr><tr><td>Temporary shoring (2nd floor, 8 weeks)</td><td>1 LS</td><td>-</td><td>$38,000</td></tr><tr><td>Joist sistering (engineered lumber)</td><td>18 ea</td><td>$2,800</td><td>$50,400</td></tr><tr><td>Joist replacement</td><td>6 ea</td><td>$4,200</td><td>$25,200</td></tr><tr><td>Steel bearing plates + installation</td><td>12 ea</td><td>$1,600</td><td>$19,200</td></tr><tr><td>Masonry repair at joist pockets</td><td>12 ea</td><td>$2,100</td><td>$25,200</td></tr><tr><td>Historic timber disposal (per county regs)</td><td>1 LS</td><td>-</td><td>$4,800</td></tr><tr><td>Heritage Structural add'l engineering</td><td>1 LS</td><td>-</td><td>$14,500</td></tr><tr><td>General conditions extension (4 weeks)</td><td>4 wk</td><td>$6,200</td><td>$24,800</td></tr><tr><td>Contractor overhead &amp; profit (12%)</td><td>-</td><td>-</td><td>$24,252</td></tr><tr><td><strong>TOTAL</strong></td><td></td><td></td><td><strong>$226,352</strong></td></tr></table><h4>Schedule Impact</h4><ul><li>Remediation work will require <strong>6-8 weeks</strong> on the second floor</li><li>Temporary shoring must be in place before any work above can proceed</li><li>Second-floor co-working buildout delayed by corresponding duration</li><li><strong>Projected schedule impact: 4 weeks added to Substantial Completion</strong> (some overlap possible with other floor work)</li><li><strong>New projected Substantial Completion: May 29, 2026</strong></li></ul><h4>Contractor's Position</h4><p>This constitutes a <strong>concealed condition</strong> as defined in AIA A201-2017 &sect; 3.7.4. The condition was not visible or reasonably discoverable during the design phase. The Owner accepted the risk of limited pre-construction investigation (per Owner-Architect Agreement &sect; 7.3). We request approval to proceed under a <strong>Construction Change Directive</strong> while the formal Change Order is negotiated, to avoid further schedule delays.</p>"
+    },
+    {
+      "id": "cs2-docC",
+      "title": "Document C: SHPO Review Letter + Internal Memo",
+      "subtitle": "August-September 2025",
+      "content": "<h4>C-1: SHPO Review Letter</h4><div class='official-letter'><p><strong>STATE HISTORIC PRESERVATION OFFICE</strong><br>Division of Historical Resources</p><p><strong>Date:</strong> August 22, 2025<br><strong>Re:</strong> Whitfield County Courthouse - Part 2 Application Review<br><strong>Project Number:</strong> HP-2024-0847<br><strong>Tax Credit Type:</strong> Federal 20% + State 25% Historic Rehabilitation Tax Credit</p><p>Dear Mr. Whitford:</p><p>We have reviewed the Part 2 application for the above-referenced project and offer the following preliminary comments:</p><p><strong>APPROVED ELEMENTS:</strong></p><ul><li>Exterior limestone facade restoration approach</li><li>Window restoration methodology (for restorable units)</li><li>Basement mechanical conversion</li><li>Ground-floor program (clerk's office retention, cafe/gallery use)</li><li>Third-floor administrative office modernization</li></ul><p><strong>ELEMENT REQUIRING FURTHER REVIEW:</strong></p><p><strong>Second-floor co-working / incubator buildout</strong>: The proposed partition layout on Drawing A-302 creates 14 enclosed offices within the two former courtrooms (Rooms 201 and 204). The original courtrooms featured double-height volumes with decorative plaster ceilings at 18 feet. The proposed partitions extend to 9 feet, leaving the upper volume exposed, but the SHPO is concerned that the <strong>density of partitions obscures the spatial character</strong> of these historically significant rooms.</p><p><strong>RECOMMENDATION:</strong></p><ol><li>Reducing the number of enclosed offices to 8 or fewer</li><li>Using glass partitions above 42 inches to maintain visual transparency</li><li>Ensuring that the decorative plaster ceilings remain fully visible from the primary circulation path</li></ol><p><strong>If the current design is submitted without modification, the SHPO may issue a \"conditional\" Part 2 approval</strong>, which could delay or complicate the tax credit certification process. A \"not consistent\" determination would jeopardize the $2,400,000 in combined tax credits.</p><p>We are available for a pre-submission consultation at your convenience.</p><p>Sincerely,<br>Margaret Liu, AIA<br>State Historic Preservation Officer</p></div><h4>C-2: Internal Memo - PDA</h4><div class='memo'><p><strong>From:</strong> Rachel Dunn, Project Manager<br><strong>To:</strong> Alan Whitford, Principal; Carlos Medina, Project Architect<br><strong>Date:</strong> September 10, 2025<br><strong>Re:</strong> Converging Issues - Whitfield Center</p><p>Team -</p><p>We have three issues that are now interconnected and need a coordinated response:</p><p><strong>1. Structural Remediation (PCO-004)</strong></p><ul><li>$226,352 cost impact + 4 weeks schedule</li><li>This is a legitimate concealed condition - our agreement acknowledges the limitation of visual-only investigation (&sect; 7.3). The Owner should bear this cost.</li><li>However, the county's capital bond has <strong>$280,000 in contingency remaining</strong>. This claim nearly exhausts it.</li><li>Heritage Structural's additional fee ($14,500) would push them past their $64,000 fixed fee to ~$78,500. We need to negotiate a formal amendment to their subconsultant agreement.</li><li><strong>Our own additional services</strong>: Redesign of second-floor framing details, coordination with Heritage Structural, additional CA site visits during remediation. I estimate 80-100 hours of additional time across the team. At blended rates, approximately $13,000-$16,000 in additional fees to bill to the Owner per &sect; 3.2.</li></ul><p><strong>2. Window Replacement - HPC Amendment</strong></p><ul><li>12 windows need replacement with compatible replicas</li><li>Next HPC meeting: October 14 (submission deadline: September 14)</li><li><strong>WE HAVE 4 DAYS to prepare the HPC submission</strong> if we want the October hearing</li><li>If we miss October, the next hearing is November 11 - the window subcontractor is scheduled to begin exterior window work October 20</li><li>Missing the October hearing means either: (a) delay window work by 4+ weeks, or (b) proceed with restoration of the 35 restorable windows and demobilize/remobilize for the 12 replacements later, at additional cost</li></ul><p><strong>3. SHPO / Tax Credit Issue</strong></p><ul><li>The second-floor design needs to change to protect $2.4M in tax credits</li><li>Reducing from 14 offices to 8 means ~600 SF less leasable co-working space</li><li>The county's pro forma assumed revenue from 14 offices - this will affect their financial projections</li><li>BUT: if we lose the tax credits, the project has a $2.4M funding gap</li><li>The redesign also intersects with the structural remediation - if we're redesigning the second floor anyway for the structural work, we should incorporate the SHPO changes simultaneously to avoid double-work</li></ul><p><strong>Recommendation:</strong> Schedule a meeting with the County Project Manager (Beth Sorenson) this week to present all three issues together. The decisions are linked and need to be made holistically.</p><p>-Rachel</p></div>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "cs2-q1",
+      "number": 1,
+      "tag": "RK",
+      "difficulty": "H",
+      "stem": "The structural timber damage on the second floor was not identified during the design phase. Based on Documents A and B, who bears primary financial responsibility for the remediation costs, and why?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The Architect, because the Architect failed to identify the condition during design"
+        },
+        {
+          "letter": "B",
+          "text": "The Contractor, because the Contractor should have included a contingency for concealed conditions in the bid"
+        },
+        {
+          "letter": "C",
+          "text": "The Owner, because the agreement acknowledges the inherent limitations of visual inspection of concealed conditions (&sect; 7.3), and the geotechnical / building investigation was an Owner-furnished service"
+        },
+        {
+          "letter": "D",
+          "text": "The structural engineer, because they should have recommended destructive testing during design"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Document A &sect; 7.3 explicitly states the Owner acknowledges that visual inspections of concealed conditions have limitations. The building investigation was an Owner-furnished service. The concealed termite and rot damage was not visible or discoverable through the visual inspection that was the agreed-upon scope. The Owner accepted this risk.",
+      "whyNot": {
+        "A": "The Architect's scope was visual inspection only - this was an agreed limitation, not a failure.",
+        "B": "A concealed condition, by definition, is not something the Contractor should have anticipated in a historic renovation bid. A201 &sect; 3.7.4 addresses this.",
+        "D": "The structural engineer relied on the investigation scope authorized by the Owner. Recommending destructive testing was an option, but the Owner limited investigation to protect the historic fabric."
+      },
+      "crossRef": "Document A &sect; 7.3; Document B contractor's position on A201 &sect; 3.7.4"
+    },
+    {
+      "id": "cs2-q2",
+      "number": 2,
+      "tag": "PE",
+      "difficulty": "M",
+      "stem": "The county has $280,000 in contingency remaining. PCO-004 totals $226,352. Based on Document C-2, what additional costs should Rachel factor into the total financial impact of the structural issue when presenting to the Owner?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Only the $226,352 in PCO-004, since all other costs are covered by existing contracts"
+        },
+        {
+          "letter": "B",
+          "text": "The $226,352 plus Heritage Structural's $14,500 additional fee plus PDA's estimated $13,000-$16,000 in additional services, for a total impact of approximately $253,852-$256,852"
+        },
+        {
+          "letter": "C",
+          "text": "The $226,352 plus a 20% contingency on top of that amount"
+        },
+        {
+          "letter": "D",
+          "text": "Only the $226,352 minus the contractor's overhead and profit, since the county should not pay markup on unforeseen conditions"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Rachel's memo identifies three cost components: the contractor's PCO-004 ($226,352), Heritage Structural's additional fee ($14,500), and PDA's own additional services ($13,000-$16,000). All three should be presented to give the Owner a complete picture.",
+      "whyNot": {
+        "A": "This omits the Architect's and consultant's additional fees, understating the true impact.",
+        "C": "An arbitrary 20% contingency on top of the estimate is not how change orders are documented.",
+        "D": "Contractor overhead and profit on changed work is standard per AIA A201."
+      },
+      "crossRef": "Document B PCO-004; Document C-2 internal memo"
+    },
+    {
+      "id": "cs2-q3",
+      "number": 3,
+      "tag": "CO",
+      "difficulty": "M",
+      "stem": "Landmark Builders has requested a Construction Change Directive (CCD) to begin structural remediation while the formal Change Order is negotiated. Under AIA A201-2017, which statement about a CCD is MOST accurate?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A CCD requires agreement on both cost and time before work can begin"
+        },
+        {
+          "letter": "B",
+          "text": "A CCD is issued by the Owner and Architect and directs the Contractor to proceed with changed work; agreement on cost adjustment may occur after the work is performed"
+        },
+        {
+          "letter": "C",
+          "text": "A CCD is identical to a Change Order and requires signatures from the Owner, Architect, and Contractor"
+        },
+        {
+          "letter": "D",
+          "text": "A CCD can only be used for deductive changes, not additions to the scope"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Under AIA A201-2017, a Construction Change Directive (CCD) is a written order signed by the Owner and Architect directing a change in the Work. It can be issued without the Contractor's agreement on cost - the cost adjustment is resolved subsequently.",
+      "whyNot": {
+        "A": "That describes a Change Order, not a CCD.",
+        "C": "A Change Order requires agreement from all three parties; a CCD only requires Owner and Architect signatures.",
+        "D": "CCDs can be used for additions, deletions, or modifications to the work."
+      },
+      "crossRef": "AIA A201-2017 &sect; 7.3 (Construction Change Directives)"
+    },
+    {
+      "id": "cs2-q4",
+      "number": 4,
+      "tag": "WP",
+      "difficulty": "H",
+      "stem": "Rachel's memo identifies that the HPC submission deadline for the October hearing is September 14, giving PDA four days (from September 10). If PDA misses the October HPC hearing, what is the MOST significant project impact?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The entire exterior restoration must stop until HPC approval is obtained"
+        },
+        {
+          "letter": "B",
+          "text": "The 35 restorable windows can proceed on schedule, but the 12 replacement windows would require the subcontractor to demobilize and remobilize later, adding cost and potentially 4+ weeks of delay to window completion"
+        },
+        {
+          "letter": "C",
+          "text": "The project loses its National Register listing"
+        },
+        {
+          "letter": "D",
+          "text": "The tax credits are automatically revoked"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The HPC amendment applies only to the 12 windows that need replacement. The approved restoration work on the 35 windows can proceed, but the subcontractor would need to demobilize and return later for the 12 replacements.",
+      "whyNot": {
+        "A": "Only the 12 replacement windows need HPC approval; the 35 restorable windows are already approved.",
+        "C": "HPC approval for window replacements does not affect National Register listing.",
+        "D": "Tax credits are related to SHPO review, not to HPC window approvals."
+      },
+      "crossRef": "Document C-2 internal memo, Item 2"
+    },
+    {
+      "id": "cs2-q5",
+      "number": 5,
+      "tag": "RK",
+      "difficulty": "H",
+      "stem": "The SHPO has recommended reducing the second-floor offices from 14 to 8 to protect the $2.4M in tax credits. Based on Documents C-1 and C-2, what is the MOST significant risk of ignoring the SHPO's recommendation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The HPC will revoke the exterior design approval"
+        },
+        {
+          "letter": "B",
+          "text": "The project will be removed from the National Register"
+        },
+        {
+          "letter": "C",
+          "text": "The SHPO may issue a \"not consistent\" determination, jeopardizing $2,400,000 in combined federal and state historic tax credits, creating a funding gap that could threaten the project's financial viability"
+        },
+        {
+          "letter": "D",
+          "text": "The county will lose its capital bond funding"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Document C-1 explicitly warns that a \"not consistent\" determination could result from the current design. The project relies on $2,400,000 in combined tax credits. Losing this creates a funding gap that threatens the project's ability to proceed within its approved budget.",
+      "whyNot": {
+        "A": "HPC and SHPO are separate bodies with different jurisdictions.",
+        "B": "Interior modifications don't affect National Register status.",
+        "D": "The capital bond is independent of tax credit compliance."
+      },
+      "crossRef": "Document C-1 SHPO letter; scenario narrative (funding structure)"
+    },
+    {
+      "id": "cs2-q6",
+      "number": 6,
+      "tag": "PE",
+      "difficulty": "H",
+      "stem": "Rachel recommends combining the SHPO-required redesign with the structural remediation work on the second floor (Document C-2). What is the PRIMARY benefit of this approach?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "It eliminates the need for Heritage Structural's involvement in the second-floor work"
+        },
+        {
+          "letter": "B",
+          "text": "It avoids performing two separate redesign efforts on the same floor, reducing duplicated architectural and engineering work, and minimizes construction disruption by coordinating both changes during the same period of second-floor downtime"
+        },
+        {
+          "letter": "C",
+          "text": "It allows PDA to charge the Owner only once for additional services instead of twice"
+        },
+        {
+          "letter": "D",
+          "text": "It eliminates the 4-week schedule delay from the structural remediation"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The structural remediation already requires the second floor to be shored, cleared, and reworked. Performing the SHPO-required redesign simultaneously means one disruption instead of two, one set of revised drawings instead of two, and coordinated construction instead of sequential rework.",
+      "whyNot": {
+        "A": "Heritage Structural is still needed for the structural work.",
+        "C": "Billing strategy is a secondary concern - the primary benefit is efficiency.",
+        "D": "The 4-week delay from structural remediation still applies; the benefit is avoiding additional delay from a separate redesign."
+      },
+      "crossRef": "Document C-2 internal memo, Recommendation"
+    },
+    {
+      "id": "cs2-q7",
+      "number": 7,
+      "tag": "CO",
+      "difficulty": "M",
+      "stem": "Heritage Structural's fixed-fee contract is $64,000, and they have billed $48,200 to date. The structural remediation will require an additional $14,500 (included in PCO-004). Based on Documents A and B, what is the correct contractual approach for PDA?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pay Heritage Structural from PDA's own fee since they are PDA's subconsultant"
+        },
+        {
+          "letter": "B",
+          "text": "Negotiate a formal amendment to Heritage Structural's subconsultant agreement for the additional scope, and pass the cost through to the Owner as part of the additional services claim under &sect; 3.2"
+        },
+        {
+          "letter": "C",
+          "text": "Instruct Heritage Structural to bill the Contractor directly since the cost is included in the Contractor's PCO"
+        },
+        {
+          "letter": "D",
+          "text": "Absorb the $14,500 within Heritage Structural's existing $64,000 fixed fee by reducing their remaining scope"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Heritage Structural is PDA's subconsultant. PDA holds the contract with the Owner. The correct flow is: amend the subconsultant agreement, then pass the cost through to the Owner as Additional Services under &sect; 3.2.",
+      "whyNot": {
+        "A": "PDA should not absorb costs caused by conditions that are the Owner's risk.",
+        "C": "Heritage Structural's contract is with PDA, not with the Contractor.",
+        "D": "The $64,000 fixed fee covers the original scope. You cannot reduce committed scope to absorb new work."
+      },
+      "crossRef": "Document A &sect; 3.2, &sect; 5.2; Document B PCO-004; Document C-2"
+    },
+    {
+      "id": "cs2-q8",
+      "number": 8,
+      "tag": "RM",
+      "difficulty": "M",
+      "stem": "PDA's team will need 80-100 additional hours to manage the second-floor redesign (Document C-2). Based on the hourly rates in Document A, which allocation of staff time is MOST appropriate for this scope?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Assign all hours to the Principal at $225/hr to ensure quality - total cost approximately $18,000-$22,500"
+        },
+        {
+          "letter": "B",
+          "text": "Distribute hours across the team based on task requirements: Principal for preservation-sensitive decisions, Project Manager for coordination, Project Architect for drawing revisions, and Technician for field documentation - yielding the estimated $13,000-$16,000 at blended rates"
+        },
+        {
+          "letter": "C",
+          "text": "Assign all hours to the Preservation Technician at $110/hr to minimize cost to the Owner - total cost approximately $8,800-$11,000"
+        },
+        {
+          "letter": "D",
+          "text": "Do not bill for additional hours since the work falls within the scope of Construction Administration basic services"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Different tasks require different expertise levels. The Principal handles preservation-sensitive decisions, the PM coordinates, the Project Architect produces revised drawings, and the Technician documents field conditions. This yields the $13,000-$16,000 estimate at blended rates.",
+      "whyNot": {
+        "A": "Assigning all hours to the Principal is inefficient and inflates the cost beyond what the task requires.",
+        "C": "A Technician cannot make preservation design decisions or coordinate consultants.",
+        "D": "Section 3.2 designates redesign for unforeseen conditions as Additional Services, not part of CA basic services."
+      },
+      "crossRef": "Document A &sect; 3.2, &sect; 5.2; Document C-2"
+    },
+    {
+      "id": "cs2-q9",
+      "number": 9,
+      "tag": "RK",
+      "difficulty": "M",
+      "stem": "If the county decides to maintain 14 offices on the second floor despite the SHPO's concerns, which of the following represents the BEST risk management documentation for the Architect?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "No documentation is needed since the decision is the Owner's responsibility"
+        },
+        {
+          "letter": "B",
+          "text": "Send a written advisory to the Owner clearly stating the SHPO's concerns, the specific risk of a \"not consistent\" determination, the potential loss of $2.4M in tax credits, and request the Owner's written acknowledgment of the risk before proceeding with the current design"
+        },
+        {
+          "letter": "C",
+          "text": "Refuse to continue working on the project until the Owner agrees to reduce the offices"
+        },
+        {
+          "letter": "D",
+          "text": "Notify the SHPO directly that the Owner is overriding their recommendation"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The Architect has a professional obligation to advise the Owner of material risks. A written advisory documenting the SHPO's concerns, the specific financial risk ($2.4M), and requesting written acknowledgment protects both the project and the Architect.",
+      "whyNot": {
+        "A": "Failing to document risk advice is a professional liability exposure.",
+        "C": "Refusing to continue is disproportionate - the Architect advises; the Owner decides.",
+        "D": "Going around the Owner to the SHPO violates the Architect's duty to the client."
+      },
+      "crossRef": "Document C-1 SHPO letter; Document A &sect; 2.6"
+    },
+    {
+      "id": "cs2-q10",
+      "number": 10,
+      "tag": "WP",
+      "difficulty": "H",
+      "stem": "Considering all three interconnected issues (structural remediation, HPC window amendment, SHPO tax credit concern) and the information in all documents, which sequencing of decisions is MOST critical for protecting the project's schedule, budget, and funding?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Resolve the SHPO issue first since it has the largest financial impact, then address structural remediation, then handle the HPC amendment when convenient"
+        },
+        {
+          "letter": "B",
+          "text": "Address HPC submission first (4-day deadline on September 14), then present the structural remediation and SHPO redesign as a combined package to the County, with the recommendation to incorporate both second-floor changes simultaneously during the structural remediation downtime"
+        },
+        {
+          "letter": "C",
+          "text": "Issue the Construction Change Directive for structural remediation immediately and defer all other decisions until the structural work is complete"
+        },
+        {
+          "letter": "D",
+          "text": "Request a 90-day project pause to fully assess all three issues before making any decisions"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The HPC submission has the most urgent deadline (4 days). The structural remediation and SHPO redesign are interconnected and should be presented as a combined package to avoid double-work on the second floor. This sequencing addresses all three issues with the correct priority order.",
+      "whyNot": {
+        "A": "Ignoring the HPC deadline (4 days away) while resolving the SHPO issue first causes a guaranteed 4-week window delay.",
+        "C": "Issuing the CCD for structural work without addressing the SHPO redesign means potentially reworking the second floor twice.",
+        "D": "A 90-day pause is excessive, costly, and unnecessary when the issues are manageable with proper sequencing."
+      },
+      "crossRef": "All documents; Document C-2 timeline analysis"
+    }
+  ]
+}

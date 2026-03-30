@@ -1,0 +1,365 @@
+{
+  "id": "cs3",
+  "number": 3,
+  "title": "Municipal Library Branch",
+  "subtitle": "Glenbrook East Branch Library",
+  "difficulty": "E-M",
+  "focusAreas": [
+    "Public procurement",
+    "Budget constraints",
+    "Quality control"
+  ],
+  "scenario": "<h3>Project Overview</h3><p><strong>CivicSpace Architects</strong>, a 10-person firm focused on public and institutional projects, has been selected by the <strong>City of Glenbrook</strong> to design a new branch library. The project, the <strong>\"Glenbrook East Branch Library,\"</strong> includes:</p><ul><li><strong>Single-story building</strong>: 9,600 SF on a 0.8-acre municipal lot</li><li><strong>Program spaces</strong>: Adult collection, children's area, teen zone, 2 meeting rooms, maker space, staff workroom, public restrooms</li><li><strong>Site work</strong>: 28-space parking lot, accessible entry plaza, stormwater rain garden, book drop lane</li><li><strong>Sustainability</strong>: The City requires the building to meet <strong>LEED Silver</strong> certification (minimum)</li></ul><h3>Key Team Members at CivicSpace</h3><ul><li><strong>Denise Okafor, AIA, LEED AP</strong> - Principal-in-Charge</li><li><strong>James Thorne</strong> - Project Manager (your role)</li><li><strong>Elena Vasquez</strong> - Project Architect / Interior Designer</li></ul><h3>Consultants</h3><ul><li><strong>Atlas Engineering</strong> - Structural</li><li><strong>ClearPoint MEP</strong> - Mechanical, Electrical, Plumbing</li><li><strong>SiteLogic Civil</strong> - Civil engineering and landscape</li><li><strong>EcoMetrics</strong> - LEED consulting / energy modeling</li></ul><h3>Contractor</h3><ul><li><strong>Daniels Municipal Construction</strong> - General Contractor (selected via <strong>competitive sealed bid</strong> per city procurement code; lowest responsible bidder)</li></ul><h3>Project Budget</h3><ul><li><strong>Total project budget</strong>: $4,800,000 (funded by municipal bond referendum)</li><li><strong>Construction budget</strong>: $3,900,000</li><li><strong>Soft costs</strong>: $900,000 (design fees, permits, FF&E, technology, contingency)</li><li><strong>Construction contingency</strong>: $195,000 (5% of construction budget)</li><li><strong>City policy</strong>: Any change order exceeding $25,000 requires <strong>City Council approval</strong> at a public meeting (meetings held 1st and 3rd Tuesday of each month)</li></ul><h3>Project Timeline</h3><table><tr><th>Milestone</th><th>Date</th></tr><tr><td>Design start</td><td>September 2, 2024</td></tr><tr><td>SD completion</td><td>November 15, 2024</td></tr><tr><td>DD completion</td><td>February 14, 2025</td></tr><tr><td>CD completion</td><td>May 16, 2025</td></tr><tr><td>Public bid opening</td><td>June 24, 2025</td></tr><tr><td>Contract award</td><td>July 8, 2025</td></tr><tr><td>Construction start</td><td>August 4, 2025</td></tr><tr><td>Substantial Completion target</td><td>May 22, 2026</td></tr><tr><td>Grand opening target</td><td>July 4, 2026 (City's 150th anniversary)</td></tr><tr><td>Total construction duration</td><td>42 weeks</td></tr></table><h3>Current Situation (November 2025)</h3><p>It is <strong>November 2025</strong> - roughly 13 weeks into construction. Several issues have emerged:</p><ol><li><strong>Value engineering dispute</strong>: The low bid came in at <strong>$4,180,000</strong> - $280,000 over budget. After negotiation, a VE package reduced the contract to <strong>$3,920,000</strong> ($20,000 over, absorbed from contingency). Some VE substitutions are now causing quality concerns.</li><li><strong>Submittals backlog</strong>: The contractor has submitted 40 of 68 required submittals, but <strong>18 are still pending Architect review</strong>. The contractor claims the review backlog is delaying procurement.</li><li><strong>Owner-requested addition</strong>: The Library Director has asked to add a <strong>drive-through book return lane</strong> with an automated sorting system (removed during VE, but Library Board has since allocated $85,000).</li><li><strong>LEED documentation gap</strong>: Two VE substitutions may not meet EPD requirements for LEED Materials &amp; Resources credits. If lost, the project drops below LEED Silver.</li></ol>",
+  "documents": [
+    {
+      "id": "cs3-docA",
+      "title": "Document A: Bid Tabulation + Value Engineering Log",
+      "subtitle": "Bid Opening: June 24, 2025",
+      "content": "<h4>Bid Tabulation Summary</h4><table><tr><th>Bidder</th><th>Base Bid</th><th>Alt 1 (Enhanced Landscaping)</th><th>Alt 2 (Solar-Ready Roof)</th></tr><tr><td>Daniels Municipal Construction</td><td>$4,180,000</td><td>+$62,000</td><td>+$38,000</td></tr><tr><td>Riverstone Builders</td><td>$4,310,000</td><td>+$71,000</td><td>+$44,000</td></tr><tr><td>Apex General Contractors</td><td>$4,455,000</td><td>+$58,000</td><td>+$41,000</td></tr><tr><td>BrightPath Construction</td><td>$4,520,000</td><td>+$65,000</td><td>+$36,000</td></tr></table><p><strong>Engineer's Estimate:</strong> $3,850,000</p><p><em>Note: All bids exceeded the construction budget of $3,900,000.</em></p><h4>Value Engineering Log - Negotiated Reductions</h4><table><tr><th>VE Item</th><th>Description</th><th>Original Spec</th><th>VE Substitute</th><th>Savings</th></tr><tr><td>VE-01</td><td>Roofing membrane</td><td>80-mil TPO, Class A, EPD-certified</td><td>60-mil TPO, Class A, no EPD</td><td>-$34,000</td></tr><tr><td>VE-02</td><td>Interior paint</td><td>Low-VOC, HPD + EPD certified</td><td>Low-VOC, HPD only (no EPD)</td><td>-$8,000</td></tr><tr><td>VE-03</td><td>Meeting room partition</td><td>STC-52 rated acoustic partition</td><td>STC-48 rated acoustic partition</td><td>-$12,000</td></tr><tr><td>VE-04</td><td>Parking lot paving</td><td>Full-depth asphalt (4\" base + 2\" surface)</td><td>Reduced section (3\" base + 1.5\" surface)</td><td>-$18,000</td></tr><tr><td>VE-05</td><td>Automated book return</td><td>Drive-through return with sorting</td><td>Eliminated entirely</td><td>-$85,000</td></tr><tr><td>VE-06</td><td>Storefront glazing</td><td>Thermally broken aluminum, triple-pane</td><td>Thermally broken aluminum, dual-pane</td><td>-$42,000</td></tr><tr><td>VE-07</td><td>Ceiling tile</td><td>Mineral fiber, NRC 0.90, recycled content</td><td>Mineral fiber, NRC 0.85, standard</td><td>-$11,000</td></tr><tr><td>VE-08</td><td>Site concrete walks</td><td>Integral color with exposed aggregate</td><td>Standard broom finish</td><td>-$16,000</td></tr><tr><td>VE-09</td><td>Landscape plantings</td><td>Native species per LEED SS credit</td><td>Reduced palette, still native-compliant</td><td>-$14,000</td></tr><tr><td>VE-10</td><td>Earthwork</td><td>Export 400 CY excess soil</td><td>Spread on-site and regrade</td><td>-$20,000</td></tr></table><p><strong>Total Savings:</strong> -$260,000<br><strong>Revised Contract Sum:</strong> $4,180,000 - $260,000 = <strong>$3,920,000</strong><br><strong>Over budget by:</strong> $20,000 (absorbed from contingency, reducing contingency to $175,000)</p>"
+    },
+    {
+      "id": "cs3-docB",
+      "title": "Document B: Submittal Log + Contractor Correspondence",
+      "subtitle": "Status as of November 10, 2025",
+      "content": "<h4>Submittal Log (Partial)</h4><table><tr><th>Sub #</th><th>Description</th><th>Received</th><th>Due (10 BD)</th><th>Status</th><th>Notes</th></tr><tr><td>03-01</td><td>Concrete mix design</td><td>Aug 18</td><td>Sep 2</td><td class='status-done'>APPROVED</td><td>-</td></tr><tr><td>04-01</td><td>Structural steel shop dwgs</td><td>Aug 25</td><td>Sep 9</td><td class='status-done'>APPROVED</td><td>-</td></tr><tr><td>05-01</td><td>Steel deck</td><td>Sep 2</td><td>Sep 16</td><td class='status-done'>APPROVED</td><td>-</td></tr><tr><td>07-01</td><td>Roofing membrane (VE-01)</td><td>Sep 8</td><td>Sep 22</td><td class='status-resubmit'>REVISE &amp; RESUBMIT</td><td>No EPD; see LEED concern</td></tr><tr><td>07-02</td><td>Roof insulation</td><td>Sep 8</td><td>Sep 22</td><td class='status-done'>APPROVED</td><td>-</td></tr><tr><td>08-01</td><td>Storefront system (VE-06)</td><td>Sep 15</td><td>Sep 29</td><td class='status-done'>APPROVED</td><td>Dual-pane per VE</td></tr><tr><td>09-01</td><td>Interior paint (VE-02)</td><td>Sep 15</td><td>Sep 29</td><td class='status-resubmit'>REVISE &amp; RESUBMIT</td><td>No EPD; see LEED concern</td></tr><tr><td>09-02</td><td>Ceiling tile (VE-07)</td><td>Sep 22</td><td>Oct 6</td><td class='status-done'>APPROVED</td><td>NRC 0.85 per VE</td></tr><tr><td>10-01</td><td>Operable partition (VE-03)</td><td>Sep 22</td><td>Oct 6</td><td class='status-done'>APPROVED</td><td>STC-48 per VE</td></tr><tr><td>15-01</td><td>Plumbing fixtures</td><td>Oct 1</td><td>Oct 15</td><td class='status-done'>APPROVED</td><td>-</td></tr><tr><td>15-02</td><td>HVAC units</td><td>Oct 6</td><td>Oct 20</td><td class='status-pending'>PENDING</td><td>-</td></tr><tr><td>15-03</td><td>HVAC controls</td><td>Oct 6</td><td>Oct 20</td><td class='status-pending'>PENDING</td><td>-</td></tr><tr><td>16-01</td><td>Electrical panels</td><td>Oct 13</td><td>Oct 27</td><td class='status-pending'>PENDING</td><td>-</td></tr><tr><td>16-02</td><td>Light fixtures</td><td>Oct 13</td><td>Oct 27</td><td class='status-pending'>PENDING</td><td>-</td></tr><tr><td>16-03</td><td>Fire alarm system</td><td>Oct 20</td><td>Nov 3</td><td class='status-pending'>PENDING</td><td>-</td></tr><tr><td>22-01</td><td>Casework / millwork</td><td>Oct 20</td><td>Nov 3</td><td class='status-pending'>PENDING</td><td>Long lead - 12 wk</td></tr><tr><td>22-02</td><td>Library shelving</td><td>Oct 27</td><td>Nov 10</td><td class='status-pending'>PENDING</td><td>Long lead - 10 wk</td></tr><tr><td>23-01</td><td>Signage / wayfinding</td><td>Oct 27</td><td>Nov 10</td><td class='status-pending'>PENDING</td><td>-</td></tr></table><p><strong>Summary:</strong> 40 of 68 submittals received; 22 reviewed (20 approved, 2 revise/resubmit); 18 pending review.</p><h4>Contractor Letter - November 7, 2025</h4><div class='letter'><p><strong>DANIELS MUNICIPAL CONSTRUCTION</strong><br>RE: Submittal Review Delays - Glenbrook East Branch Library</p><p>Dear Mr. Thorne:</p><p>We are writing to formally notify CivicSpace Architects that the current backlog of <strong>18 pending submittal reviews</strong> is creating procurement delays that will impact the project schedule if not resolved within the next two weeks.</p><p>Of particular concern:</p><ul><li><strong>Submittal 22-01 (Casework/Millwork)</strong> has a 12-week lead time. If not approved by November 17, the casework will not be delivered before the scheduled installation date of February 9, 2026.</li><li><strong>Submittal 22-02 (Library Shelving)</strong> has a 10-week lead time with a similar concern.</li><li><strong>Submittals 15-02 and 15-03 (HVAC)</strong> are needed for rough-in coordination starting December 1.</li></ul><p>We respectfully request:</p><ol><li>Prioritized review of long-lead submittals (22-01, 22-02) by November 14</li><li>A committed schedule for clearing the remaining backlog by November 28</li><li>Acknowledgment that any delays to procurement caused by late submittal review will be considered Architect-caused delays for purposes of schedule impact</li></ol><p>Sincerely,<br>Karen Phelps<br>Project Manager, Daniels Municipal Construction</p></div>"
+    },
+    {
+      "id": "cs3-docC",
+      "title": "Document C: LEED Scorecard + EcoMetrics Memo",
+      "subtitle": "Prepared November 5, 2025",
+      "content": "<h4>LEED v4.1 BD+C Scorecard</h4><p><strong>Certification Target:</strong> Silver (50-59 points)</p><table><tr><th>Category</th><th>Available</th><th>Targeted</th><th>At Risk</th><th>Achieved</th></tr><tr><td>Integrative Process</td><td>1</td><td>1</td><td>0</td><td>1</td></tr><tr><td>Location &amp; Transportation</td><td>16</td><td>9</td><td>0</td><td>9</td></tr><tr><td>Sustainable Sites</td><td>10</td><td>6</td><td>0</td><td>5</td></tr><tr><td>Water Efficiency</td><td>11</td><td>7</td><td>0</td><td>6</td></tr><tr><td>Energy &amp; Atmosphere</td><td>33</td><td>14</td><td>0</td><td>10</td></tr><tr><td>Materials &amp; Resources</td><td>13</td><td>7</td><td class='at-risk'><strong>4</strong></td><td>3</td></tr><tr><td>Indoor Environmental Quality</td><td>16</td><td>8</td><td>0</td><td>7</td></tr><tr><td>Innovation</td><td>6</td><td>3</td><td>0</td><td>2</td></tr><tr><td>Regional Priority</td><td>4</td><td>2</td><td>0</td><td>2</td></tr><tr><td><strong>TOTAL</strong></td><td><strong>110</strong></td><td><strong>57</strong></td><td><strong>4</strong></td><td><strong>45</strong></td></tr></table><p><strong>Current achieved:</strong> 45 points (pending construction-phase credits)<br><strong>Projected total:</strong> 53 points (Silver = 50-59)<br><strong>If 4 at-risk MR points are lost:</strong> 49 points (below Silver threshold)</p><h4>EcoMetrics Memo - November 5, 2025</h4><div class='memo'><p><strong>TO:</strong> James Thorne, CivicSpace Architects<br><strong>FROM:</strong> Nadia Kowalski, EcoMetrics<br><strong>RE:</strong> LEED Materials &amp; Resources Credit Risk - VE Items 01 and 02</p><p>James -</p><p>During our LEED documentation review, we identified that two value engineering substitutions are jeopardizing 4 points in the Materials &amp; Resources (MR) category:</p><p><strong>MR Credit: Building Product Disclosure and Optimization - EPD (2 points)</strong></p><ul><li>Requires minimum 20 permanently installed products with Environmental Product Declarations (EPDs)</li><li>Original design specified 23 products with EPDs</li><li>VE-01 (roofing membrane) and VE-02 (interior paint) both removed EPD-certified products</li><li>Current count: 21 EPD-certified products... however, Submittals 07-01 and 09-01 were returned \"Revise &amp; Resubmit\" because the submitted products lack EPDs</li><li>If the contractor installs the non-EPD products per the VE specification, count drops to <strong>19 - below the 20-product threshold</strong></li></ul><p><strong>MR Credit: Building Product Disclosure and Optimization - Material Ingredients (2 points)</strong></p><ul><li>Requires Health Product Declarations (HPDs) for 20 products</li><li>VE-02 (paint) substitution removed HPD+EPD certified paint but retained HPD-only</li><li>This credit is currently at 20 products - <strong>no margin for error</strong></li></ul><p><strong>Options:</strong></p><ol><li><strong>Revert VE-01 and VE-02</strong> to original EPD-certified products (+$42,000 cost)</li><li><strong>Find alternative EPD-certified products</strong> at similar cost to the VE substitutes (requires contractor cooperation and resubmittal)</li><li><strong>Accept the point loss</strong> and attempt to make up 4 points elsewhere (difficult at this stage)</li></ol><p><strong>Recommendation:</strong> Option 2 is preferred. Identified substitutes:</p><ul><li>Roofing: GenFlex EZ TPO 60-mil - EPD-certified, cost delta approximately +$8,000 vs. VE substitute</li><li>Paint: Sherwin-Williams Harmony - EPD + HPD certified, cost delta approximately +$3,000 vs. VE substitute</li></ul><p><strong>Total additional cost for Option 2: approximately $11,000</strong></p><p>This needs to be resolved before the products are ordered. The roofing membrane has a 4-week lead time and is scheduled for installation starting January 12, 2026.</p><p>-Nadia</p></div>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "cs3-q1",
+      "number": 1,
+      "tag": "CO",
+      "difficulty": "E",
+      "stem": "All four bids exceeded the construction budget of $3,900,000. Based on Document A, which of the following BEST describes the appropriate response under typical public procurement procedures?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reject all bids and redesign the project to reduce costs"
+        },
+        {
+          "letter": "B",
+          "text": "Accept the lowest bid regardless of budget, since public procurement requires awarding to the lowest responsible bidder"
+        },
+        {
+          "letter": "C",
+          "text": "Negotiate value engineering reductions with the lowest responsible bidder to bring the contract within or near the budget, as was done in this case"
+        },
+        {
+          "letter": "D",
+          "text": "Award the contract to the second-lowest bidder because they may be more willing to negotiate"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "When all bids exceed the budget in a public procurement process, the typical approach is to negotiate value engineering with the lowest responsible bidder.",
+      "whyNot": {
+        "A": "Rejecting all bids and redesigning is costly and time-consuming; VE negotiation is standard practice.",
+        "B": "Public agencies have budget authority limits - they cannot simply accept a bid that exceeds the approved budget.",
+        "D": "Negotiating with a non-low bidder undermines the competitive bid process and may violate procurement law."
+      },
+      "crossRef": "Document A, Bid Tabulation and VE Log"
+    },
+    {
+      "id": "cs3-q2",
+      "number": 2,
+      "tag": "RK",
+      "difficulty": "M",
+      "stem": "EcoMetrics has identified that VE items 01 and 02 may cause the project to fall below LEED Silver certification. Based on Document C, what is the total financial risk if LEED Silver is not achieved?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "$11,000 - the cost of substitute EPD-certified products"
+        },
+        {
+          "letter": "B",
+          "text": "$42,000 - the cost of reverting to original specifications"
+        },
+        {
+          "letter": "C",
+          "text": "The risk extends beyond direct costs - the City's capital improvement policy mandates LEED Silver for municipal buildings over 5,000 SF; failure could create a policy compliance issue in addition to the direct remediation costs"
+        },
+        {
+          "letter": "D",
+          "text": "There is no financial risk because LEED certification is optional"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The risk is not just the remediation cost - it's the policy compliance issue. The City mandates LEED Silver for all municipal buildings over 5,000 SF.",
+      "whyNot": {
+        "A": "This is a remediation cost, not the full risk exposure.",
+        "B": "This is also just a remediation cost.",
+        "D": "LEED Silver is mandated by City policy, making it effectively mandatory for this project."
+      },
+      "crossRef": "Document C (LEED scorecard + EcoMetrics memo); scenario narrative"
+    },
+    {
+      "id": "cs3-q3",
+      "number": 3,
+      "tag": "PE",
+      "difficulty": "M",
+      "stem": "The contractor has formally notified the Architect of a submittal review backlog (Document B). Which of the following is the MOST appropriate immediate response from James?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reject the contractor's letter as an attempt to shift blame and continue reviewing at the normal pace"
+        },
+        {
+          "letter": "B",
+          "text": "Acknowledge the backlog, prioritize long-lead submittals (casework and shelving) for immediate review, provide a written schedule for clearing the remaining submittals, and document any submittals that were submitted late or incomplete"
+        },
+        {
+          "letter": "C",
+          "text": "Request a schedule extension from the Owner to allow more review time"
+        },
+        {
+          "letter": "D",
+          "text": "Hire additional staff to review all 18 submittals simultaneously and bill the Owner for the additional expense"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The contractor's concerns are legitimate - long-lead submittals have real procurement consequences. The professional response is to acknowledge, prioritize, provide a schedule, and also document any contractor-side submission issues.",
+      "whyNot": {
+        "A": "Dismissing a legitimate concern damages the professional relationship and may create liability.",
+        "C": "Requesting a schedule extension is premature - the backlog may be clearable if prioritized properly.",
+        "D": "Billing the Owner for additional staff to address a submittal backlog would require justification."
+      },
+      "crossRef": "Document B, Contractor letter; contract 10-business-day requirement"
+    },
+    {
+      "id": "cs3-q4",
+      "number": 4,
+      "tag": "WP",
+      "difficulty": "M",
+      "stem": "Based on Document B, Submittal 22-01 (Casework/Millwork) has a 12-week lead time and must be approved by November 17 to meet the February 9 installation date. If the submittal is not approved until November 28, how many weeks will the casework delivery be delayed?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "No delay - the contractor can expedite the order"
+        },
+        {
+          "letter": "B",
+          "text": "Approximately 2 weeks (the 11 business days between Nov 17 and Nov 28)"
+        },
+        {
+          "letter": "C",
+          "text": "Approximately 12 weeks (the entire lead time restarts)"
+        },
+        {
+          "letter": "D",
+          "text": "Cannot be determined without knowing the manufacturer's schedule"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The casework has a 12-week lead time from approval. If approved November 17, delivery around February 9. If approved November 28, delivery shifts approximately 2 weeks to around February 23.",
+      "whyNot": {
+        "A": "Expediting is possible but not guaranteed and typically costs extra.",
+        "C": "The lead time doesn't restart - it begins from the approval date.",
+        "D": "The calculation is straightforward: delay in approval equals approximately equal delay in delivery."
+      },
+      "crossRef": "Document B submittal log, contractor letter"
+    },
+    {
+      "id": "cs3-q5",
+      "number": 5,
+      "tag": "CO",
+      "difficulty": "H",
+      "stem": "The Library Director wants to add back the automated book return lane (eliminated as VE-05) using $85,000 from the Library Board's operating budget. Based on the scenario narrative and Document A, what contractual and procedural considerations apply?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The Library Director can authorize the addition directly since the funding comes from the Library Board, not the construction budget"
+        },
+        {
+          "letter": "B",
+          "text": "Since $85,000 exceeds the $25,000 threshold, the change order requires City Council approval at a public meeting; the funding source does not change the procurement approval requirement for a publicly bid contract"
+        },
+        {
+          "letter": "C",
+          "text": "The addition can be handled as a minor field change without a formal change order since it was in the original design"
+        },
+        {
+          "letter": "D",
+          "text": "The contractor must rebid the book return lane since it was eliminated during value engineering"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "This is a publicly bid contract. The City's procurement code requires City Council approval for any change order exceeding $25,000. The funding source does not change the procurement authority requirement.",
+      "whyNot": {
+        "A": "The Library Director cannot independently modify a City contract that went through competitive sealed bidding.",
+        "C": "The item was formally eliminated through VE. Adding it back is a change order, not a field modification.",
+        "D": "Rebidding is not required for owner-directed additions to an existing contract."
+      },
+      "crossRef": "Scenario narrative ($25,000 City Council threshold); Document A VE-05"
+    },
+    {
+      "id": "cs3-q6",
+      "number": 6,
+      "tag": "RK",
+      "difficulty": "H",
+      "stem": "Considering EcoMetrics' three options in Document C, which approach BEST balances cost, schedule, and LEED compliance risk?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Option 1 - Revert to original specifications ($42,000) to guarantee LEED compliance with no risk"
+        },
+        {
+          "letter": "B",
+          "text": "Option 2 - Substitute EPD-certified products at similar cost ($11,000 additional), which maintains LEED compliance at significantly lower cost while requiring contractor cooperation and new submittals"
+        },
+        {
+          "letter": "C",
+          "text": "Option 3 - Accept the point loss and attempt to recover elsewhere, since 4 points can likely be found in other categories"
+        },
+        {
+          "letter": "D",
+          "text": "Ignore the issue entirely since the project is still 8 points above Silver if the remaining pending credits are achieved"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Option 2 achieves LEED compliance at $11,000 vs. $42,000 for Option 1, while maintaining the VE cost structure. The schedule allows for this if acted upon promptly.",
+      "whyNot": {
+        "A": "Option 1 works but costs nearly 4x more for the same outcome.",
+        "C": "The scorecard shows the project at 53 projected points. Losing 4 drops it to 49 - below Silver (50). Finding 4 replacement points at this stage is extremely difficult.",
+        "D": "The 45 achieved + 8 pending = 53, minus 4 = 49. The margin is too thin to ignore."
+      },
+      "crossRef": "Document C LEED scorecard and EcoMetrics memo"
+    },
+    {
+      "id": "cs3-q7",
+      "number": 7,
+      "tag": "PE",
+      "difficulty": "E",
+      "stem": "Two submittals (07-01 Roofing Membrane and 09-01 Interior Paint) were returned as \"Revise & Resubmit.\" Based on Documents A and C, what is the PRIMARY reason these submittals were not approved?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The products did not meet fire rating requirements"
+        },
+        {
+          "letter": "B",
+          "text": "The products submitted matched the VE specification but lacked Environmental Product Declarations (EPDs), which are required for LEED Materials & Resources credits"
+        },
+        {
+          "letter": "C",
+          "text": "The contractor submitted the wrong products entirely"
+        },
+        {
+          "letter": "D",
+          "text": "The submittals were incomplete and missing required test data"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The submittals were returned because the products match the VE specification (which removed the EPD requirement) but installing non-EPD products would drop the LEED EPD-certified product count below the 20-product threshold.",
+      "whyNot": {
+        "A": "Both VE products still meet fire rating and performance requirements.",
+        "C": "The products are what the VE specification calls for - they're 'correct' per VE but problematic for LEED.",
+        "D": "The submittals themselves were complete; the issue is the products' LEED compliance characteristics."
+      },
+      "crossRef": "Document A VE-01, VE-02; Document C EcoMetrics memo"
+    },
+    {
+      "id": "cs3-q8",
+      "number": 8,
+      "tag": "WP",
+      "difficulty": "H",
+      "stem": "The roofing membrane has a 4-week lead time and is scheduled for installation starting January 12, 2026 (per Document C). If the LEED-compliant substitute product is approved, what is the latest date the revised submittal must be approved to avoid delaying the roofing installation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "November 14, 2025"
+        },
+        {
+          "letter": "B",
+          "text": "December 1, 2025"
+        },
+        {
+          "letter": "C",
+          "text": "December 15, 2025"
+        },
+        {
+          "letter": "D",
+          "text": "January 1, 2026"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Installation starts January 12, 2026. With a 4-week lead time, the order must be placed by approximately December 15, 2025.",
+      "whyNot": {
+        "A": "November 14 would provide more margin but is not the latest date.",
+        "B": "December 1 provides 6 weeks, which is more margin than needed.",
+        "D": "January 1 leaves only 11 calendar days - less than the 4-week lead time."
+      },
+      "crossRef": "Document C EcoMetrics memo (4-week lead time, Jan 12 installation)"
+    },
+    {
+      "id": "cs3-q9",
+      "number": 9,
+      "tag": "CO",
+      "difficulty": "M",
+      "stem": "The value engineering process reduced the contract from $4,180,000 to $3,920,000, which is still $20,000 over the $3,900,000 construction budget. This $20,000 was absorbed from the contingency, reducing it from $195,000 to $175,000. If the LEED-compliant substitute products add $11,000 (Option 2) and the book return lane adds $85,000, what is the remaining contingency?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "$79,000"
+        },
+        {
+          "letter": "B",
+          "text": "$175,000"
+        },
+        {
+          "letter": "C",
+          "text": "$164,000"
+        },
+        {
+          "letter": "D",
+          "text": "Cannot be determined because the book return lane uses a different funding source, so contingency is reduced only by the $11,000 LEED fix, leaving $164,000 in contingency from the bond budget; the $85,000 is funded separately by the Library Board"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "The $85,000 for the book return lane comes from the Library Board's operating budget, not from the bond-funded construction budget. The contingency is part of the bond budget. Therefore, only the $11,000 LEED fix comes from the construction contingency, leaving $164,000.",
+      "whyNot": {
+        "A": "This incorrectly subtracts the $85,000 from the bond contingency.",
+        "B": "This ignores both the LEED fix and the book return lane.",
+        "C": "This correctly deducts the $11,000 but the reasoning for excluding the $85,000 is the key point - which makes D the most complete answer."
+      },
+      "crossRef": "Scenario narrative (funding sources); Document A VE log; Document C"
+    },
+    {
+      "id": "cs3-q10",
+      "number": 10,
+      "tag": "RM",
+      "difficulty": "H",
+      "stem": "James has a team of three (including himself) and 18 submittals pending review, some requiring consultant input. He also needs to address the LEED issue, the book return lane addition, and ongoing CA duties. What is the MOST effective resource management strategy?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "James should review all 18 submittals himself to ensure consistency, then address the other issues sequentially"
+        },
+        {
+          "letter": "B",
+          "text": "Prioritize submittals by criticality (long-lead items first), delegate submittal review to Elena and consultants based on discipline, personally manage the LEED resolution and book return lane scope/approval process, and communicate a realistic review schedule to the contractor"
+        },
+        {
+          "letter": "C",
+          "text": "Request the Owner hire an additional architect to assist with the workload"
+        },
+        {
+          "letter": "D",
+          "text": "Ask the contractor to resubmit all pending submittals in a single batch after the current issues are resolved"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "With a small team and multiple competing demands, the PM must prioritize by impact and delegate by expertise. Long-lead submittals get reviewed first. Elena and consultants handle discipline-specific reviews. James personally manages the higher-level issues.",
+      "whyNot": {
+        "A": "One person reviewing all 18 submittals creates a bottleneck and delays the most critical items.",
+        "C": "Requesting additional staff is disproportionate - the backlog is manageable with proper delegation.",
+        "D": "Asking the contractor to delay resubmission worsens the problem."
+      },
+      "crossRef": "Document B (submittal log, contractor letter); Document C (LEED timeline)"
+    }
+  ]
+}

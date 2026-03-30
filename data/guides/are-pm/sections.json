@@ -1,0 +1,51 @@
+{
+  "guideId": "are-pm",
+  "sections": [
+    {
+      "sectionId": "overview",
+      "type": "reference",
+      "title": "Division Overview",
+      "description": "ARE 5.0 PM content areas, weightings, and key AIA documents",
+      "dataFile": "data/guides/are-pm/overview.json",
+      "order": 1,
+      "status": "active",
+      "addedOn": "2026-03-30"
+    },
+    {
+      "sectionId": "cs-riverfront",
+      "type": "case-study",
+      "title": "Case Study 1: Riverfront Mixed-Use Development",
+      "description": "Schedule management, change orders, consultant coordination",
+      "dataFile": "data/guides/are-pm/cs-riverfront.json",
+      "order": 2,
+      "status": "active",
+      "addedOn": "2026-03-30",
+      "questionCount": 10,
+      "difficulty": "M-H"
+    },
+    {
+      "sectionId": "cs-courthouse",
+      "type": "case-study",
+      "title": "Case Study 2: Historic Courthouse Adaptive Reuse",
+      "description": "Risk management, unforeseen conditions, owner communication",
+      "dataFile": "data/guides/are-pm/cs-courthouse.json",
+      "order": 3,
+      "status": "active",
+      "addedOn": "2026-03-30",
+      "questionCount": 10,
+      "difficulty": "M-H"
+    },
+    {
+      "sectionId": "cs-library",
+      "type": "case-study",
+      "title": "Case Study 3: Municipal Library Branch",
+      "description": "Public procurement, budget constraints, quality control",
+      "dataFile": "data/guides/are-pm/cs-library.json",
+      "order": 4,
+      "status": "active",
+      "addedOn": "2026-03-30",
+      "questionCount": 10,
+      "difficulty": "E-M"
+    }
+  ]
+}

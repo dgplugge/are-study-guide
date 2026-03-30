@@ -1,0 +1,16 @@
+{
+  "guides": [
+    {
+      "guideId": "are-pm",
+      "guideName": "ARE 5.0 - Project Management",
+      "exam": "ARE 5.0",
+      "division": "Project Management",
+      "description": "Case studies, questions, and reference materials for the PM division",
+      "status": "active",
+      "createdOn": "2026-03-30",
+      "updatedOn": "2026-03-30",
+      "tags": ["architecture", "ARE", "project-management"],
+      "sectionsFile": "data/guides/are-pm/sections.json"
+    }
+  ]
+}

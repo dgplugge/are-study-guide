@@ -1,0 +1,365 @@
+{
+  "id": "cs1",
+  "number": 1,
+  "title": "Riverfront Mixed-Use Development",
+  "subtitle": "The Confluence",
+  "difficulty": "M-H",
+  "focusAreas": [
+    "Schedule management",
+    "Change orders",
+    "Consultant coordination"
+  ],
+  "scenario": "<h3>Project Overview</h3><p><strong>Meridian Architecture</strong>, a 25-person firm in a mid-sized Midwestern city, has been engaged by <strong>Lakeshore Development Group (LDG)</strong> to design a 6-story mixed-use building on a former industrial waterfront parcel. The project, known as <strong>\"The Confluence,\"</strong> includes:</p><ul><li><strong>Ground floor</strong>: 12,000 SF of retail shell space (3 tenant bays)</li><li><strong>Floors 2-5</strong>: 48 market-rate residential units (mix of 1BR and 2BR)</li><li><strong>Floor 6</strong>: Rooftop amenity deck with pool, fitness center, and community room</li><li><strong>Below grade</strong>: Single-level parking garage (62 spaces)</li></ul><h3>Key Team Members at Meridian</h3><ul><li><strong>Sarah Chen, AIA</strong> - Principal-in-Charge</li><li><strong>Marcus Rivera</strong> - Project Manager (your role)</li><li><strong>Priya Osei</strong> - Project Architect</li><li>Two junior staff - Production team</li></ul><h3>Consultants</h3><ul><li><strong>StructurePro Engineering</strong> - Structural</li><li><strong>Greenleaf MEP</strong> - Mechanical, Electrical, Plumbing</li><li><strong>TerraForm Civil</strong> - Civil / Site</li><li><strong>Lumen Lighting Design</strong> - Specialty lighting (rooftop amenity only)</li></ul><h3>Contractor</h3><ul><li><strong>Harmon-Wells Construction</strong> - General Contractor (selected via negotiated bid)</li></ul><h3>Project Timeline</h3><table><tr><th>Milestone</th><th>Date</th></tr><tr><td>Design start</td><td>January 8, 2024</td></tr><tr><td>SD completion</td><td>March 15, 2024</td></tr><tr><td>DD completion</td><td>June 28, 2024</td></tr><tr><td>CD completion</td><td>October 18, 2024</td></tr><tr><td>Permit issuance</td><td>December 2, 2024</td></tr><tr><td>Construction start</td><td>January 6, 2025</td></tr><tr><td>Substantial Completion target</td><td>February 27, 2026</td></tr><tr><td>Total construction duration</td><td>60 weeks</td></tr></table><h3>Current Situation (June 2025)</h3><p>It is <strong>June 2025</strong> - roughly 22 weeks into construction. The project is currently <strong>2 weeks behind schedule</strong> due to unexpected soil contamination discovered during foundation work, which required a 3-week remediation effort (1 week was recovered through schedule acceleration). The owner is concerned about the delay and its impact on pre-leasing commitments for the retail spaces, which have a lease-commencement date of April 1, 2026.</p><p>Several issues have converged this month:</p><ol><li>The owner wants to add a <strong>green roof system</strong> to part of the 6th-floor amenity deck (not in original scope)</li><li>A <strong>payment dispute</strong> has arisen between the GC and the mechanical subcontractor</li><li>The <strong>structural engineer's</strong> contract was based on a fixed fee, and they are requesting additional compensation for redesign work related to the soil remediation</li><li>The city has issued a <strong>revised stormwater ordinance</strong> that may affect the site civil design</li></ol>",
+  "documents": [
+    {
+      "id": "cs1-docA",
+      "title": "Document A: Owner-Architect Agreement Excerpt",
+      "subtitle": "AIA Document B101-2017 (Modified)",
+      "content": "<p><strong>Date of Agreement:</strong> November 15, 2023<br><strong>Owner:</strong> Lakeshore Development Group, LLC<br><strong>Architect:</strong> Meridian Architecture, Inc.</p><h4>Article 1 - Initial Information</h4><p>&sect; 1.1 The Owner intends the project to consist of a 6-story mixed-use building containing approximately 72,000 gross square feet, including below-grade parking, on the property located at 450 River Road, Parcel 12-0847.</p><p>&sect; 1.2 The Owner's budget for the Cost of the Work is <strong>$14,200,000</strong>.</p><p>&sect; 1.3 The Owner's anticipated design and construction milestone schedule:</p><ul><li>Design Phase: 10 months</li><li>Permitting: 6 weeks</li><li>Construction: 60 weeks</li><li>Owner occupancy: April 2026</li></ul><h4>Article 2 - Architect's Responsibilities</h4><p>&sect; 2.1 The Architect shall provide professional services as described in this Agreement. The Architect's services consist of those services performed by the Architect, the Architect's employees, and the Architect's consultants.</p><p>&sect; 2.2 The Architect shall manage the Architect's services, research applicable design criteria, attend project meetings, communicate with members of the project team, and report progress to the Owner.</p><p>&sect; 2.3 The Architect shall coordinate its services with those services provided by the Owner and the Owner's consultants. The Architect shall be entitled to rely on the accuracy and completeness of services and information furnished by the Owner and the Owner's consultants.</p><p>&sect; 2.4 <strong>Scope of Basic Services</strong> includes: Schematic Design, Design Development, Construction Documents, Bidding/Negotiation, and Construction Administration.</p><p>&sect; 2.5 The Architect shall not be responsible for construction means, methods, techniques, sequences, procedures, or for safety precautions and programs in connection with the Work.</p><h4>Article 3 - Additional Services</h4><p>&sect; 3.1 Additional Services are not included in Basic Services and, if provided, shall be compensated in addition to the compensation for Basic Services.</p><p>&sect; 3.2 The Architect shall provide the following Additional Services only if specifically designated:</p><ul><li>Programming (Not Designated)</li><li>Measured Drawings of Existing Conditions (Not Designated)</li><li><strong>Sustainability / LEED Consulting (Not Designated)</strong></li><li>Commissioning (Not Designated)</li><li><strong>Post-Occupancy Evaluation (Not Designated)</strong></li><li>Tenant Design Services (Not Designated)</li><li><strong>Services necessitated by changes in the Owner's program or budget after SD approval (Designated - hourly rate per Exhibit B)</strong></li></ul><p>&sect; 3.3 If services beyond those described in this Agreement are required during Construction Administration due to <strong>circumstances beyond the Architect's control</strong>, including but not limited to unforeseen site conditions requiring redesign, the Architect shall notify the Owner prior to commencing such services. Compensation for such services shall be as mutually agreed or, if not agreed, at the hourly rates in Exhibit B.</p><h4>Article 4 - Owner's Responsibilities</h4><p>&sect; 4.1 The Owner shall provide information in a timely manner regarding requirements for and limitations on the Project.</p><p>&sect; 4.2 The Owner shall furnish surveys describing physical characteristics, legal limitations, and utility locations for the site.</p><p>&sect; 4.3 The Owner shall furnish services of geotechnical engineers or other consultants for subsurface conditions when the Architect requests such information.</p><p>&sect; 4.4 The Owner shall provide prompt written notice to the Architect if the Owner becomes aware of any fault or defect in the Project.</p><h4>Article 5 - Compensation</h4><p>&sect; 5.1 Basic Services compensation: <strong>Stipulated Sum of $785,000</strong></p><table><tr><th>Phase</th><th>% of Fee</th><th>Amount</th></tr><tr><td>Schematic Design</td><td>15%</td><td>$117,750</td></tr><tr><td>Design Development</td><td>20%</td><td>$157,000</td></tr><tr><td>Construction Documents</td><td>40%</td><td>$314,000</td></tr><tr><td>Bidding / Negotiation</td><td>5%</td><td>$39,250</td></tr><tr><td>Construction Administration</td><td>20%</td><td>$157,000</td></tr></table><p>&sect; 5.2 Additional Services: Hourly rates per Exhibit B.</p><table><tr><th>Personnel</th><th>Hourly Rate</th></tr><tr><td>Principal</td><td>$245 / hr</td></tr><tr><td>Project Manager</td><td>$185 / hr</td></tr><tr><td>Project Architect</td><td>$165 / hr</td></tr><tr><td>Staff Architect</td><td>$125 / hr</td></tr><tr><td>Administrative</td><td>$75 / hr</td></tr></table><p>&sect; 5.3 Reimbursable Expenses: At cost plus 10% markup. Includes printing, travel, postage, and renderings requested by the Owner.</p><p>&sect; 5.4 Payments are due within <strong>30 days</strong> of invoice date. Interest on unpaid balances shall accrue at 1.5% per month.</p><h4>Article 6 - Dispute Resolution</h4><p>&sect; 6.1 Claims, disputes, or other matters arising out of this Agreement shall first be subject to <strong>mediation</strong> as a condition precedent to binding dispute resolution.</p><p>&sect; 6.2 If mediation is unsuccessful, disputes shall be resolved by <strong>arbitration</strong> in accordance with the Construction Industry Arbitration Rules of the American Arbitration Association.</p><h4>Article 11 - Compensation for Additional Services During CA</h4><p>&sect; 11.1 If the Construction Administration phase exceeds <strong>14 months</strong> through no fault of the Architect, compensation for Basic Services CA shall be adjusted as Additional Services at the hourly rates in Exhibit B for time beyond the 14-month period.</p>"
+    },
+    {
+      "id": "cs1-docB",
+      "title": "Document B: Project Schedule (Construction Phase)",
+      "subtitle": "Prepared by Harmon-Wells Construction, Updated June 1, 2025",
+      "content": "<p><strong>Baseline Duration:</strong> 60 weeks (Jan 6, 2025 - Feb 27, 2026)<br><strong>Current Projected Completion:</strong> March 13, 2026 (2 weeks delay)</p><table class='schedule-table'><tr><th>Activity</th><th>Baseline Start</th><th>Baseline End</th><th>Actual/Projected</th><th>Status</th></tr><tr><td>Mobilization &amp; Site Prep</td><td>Jan 6, 2025</td><td>Jan 24, 2025</td><td>Complete</td><td class='status-done'>&#10003;</td></tr><tr><td>Excavation &amp; Shoring</td><td>Jan 27</td><td>Feb 21</td><td>Complete</td><td class='status-done'>&#10003;</td></tr><tr><td>&nbsp;&nbsp;Soil Remediation (added)</td><td>Feb 10</td><td>Mar 3</td><td>Complete (3 wks)</td><td class='status-done'>&#10003; *</td></tr><tr><td>Foundation &amp; Below-Grade</td><td>Feb 24</td><td>Apr 18</td><td>Mar 17 - May 2</td><td class='status-done'>&#10003;</td></tr><tr><td>Structural Steel (Garage + L1-2)</td><td>Apr 21</td><td>Jun 6</td><td>May 5 - Jun 20</td><td class='status-done'>&#10003;</td></tr><tr><td>Structural Steel (L3-6)</td><td>Jun 9</td><td>Jul 25</td><td>Jun 23 - Aug 8</td><td class='status-progress'>IN PROGRESS</td></tr><tr><td>Exterior Enclosure (L1-3)</td><td>Jul 14</td><td>Sep 5</td><td>Aug 4 - Sep 26</td><td class='status-pending'>PENDING</td></tr><tr><td>Exterior Enclosure (L4-6)</td><td>Sep 8</td><td>Oct 17</td><td>Sep 29 - Nov 7</td><td class='status-pending'>PENDING</td></tr><tr><td>MEP Rough-In (L1-3)</td><td>Aug 11</td><td>Oct 3</td><td>Sep 1 - Oct 24</td><td class='status-pending'>PENDING</td></tr><tr><td>MEP Rough-In (L4-6)</td><td>Oct 6</td><td>Nov 28</td><td>Oct 27 - Dec 19</td><td class='status-pending'>PENDING</td></tr><tr><td>Rooftop Amenity Construction</td><td>Oct 20</td><td>Dec 12</td><td>Nov 10 - Jan 2</td><td class='status-pending'>PENDING</td></tr><tr><td>Interior Finishes (L1-3)</td><td>Oct 20</td><td>Dec 26</td><td>Nov 10 - Jan 16</td><td class='status-pending'>PENDING</td></tr><tr><td>Interior Finishes (L4-6)</td><td>Jan 5, 2026</td><td>Feb 6</td><td>Jan 19 - Feb 20</td><td class='status-pending'>PENDING</td></tr><tr><td>Final MEP / Commissioning</td><td>Jan 19</td><td>Feb 13</td><td>Feb 2 - Feb 27</td><td class='status-pending'>PENDING</td></tr><tr><td>Punchlist &amp; Closeout</td><td>Feb 16</td><td>Feb 27</td><td>Mar 2 - Mar 13</td><td class='status-pending'>PENDING</td></tr></table><p><strong>Critical Path:</strong> Foundation &rarr; Structural Steel &rarr; Exterior Enclosure &rarr; MEP Rough-In &rarr; Commissioning &rarr; Closeout</p><p><em>* Soil Remediation: Unforeseen contamination (petroleum hydrocarbons) discovered during excavation. 3-week remediation required. 1 week recovered through overtime on foundation work. Net impact: 2-week delay.</em></p><h4>Pending Change Orders</h4><p><strong>PCO-007:</strong> Owner-requested green roof system (6th floor amenity deck, partial)</p><ul><li>Estimated cost: $185,000 - $220,000</li><li>Estimated schedule impact: 3-5 weeks if approved after Aug 1; 0-2 weeks if approved before Jul 15</li><li>Status: Under review by Architect</li></ul><h4>Float Analysis</h4><ul><li>Interior Finishes (L1-3): 2 weeks float</li><li>Rooftop Amenity: 1 week float</li><li>Exterior Enclosure: 0 float (critical path)</li><li>MEP Rough-In: 0 float (critical path)</li></ul>"
+    },
+    {
+      "id": "cs1-docC",
+      "title": "Document C: Project Correspondence",
+      "subtitle": "Email Chain - June 16-20, 2025",
+      "content": "<div class='email'><div class='email-header'><strong>EMAIL 1</strong><br><strong>From:</strong> David Park, VP Development - Lakeshore Development Group<br><strong>To:</strong> Sarah Chen, Meridian Architecture; Marcus Rivera, Meridian Architecture<br><strong>CC:</strong> Tom Harmon, Harmon-Wells Construction<br><strong>Date:</strong> June 16, 2025, 9:14 AM<br><strong>Subject:</strong> Green Roof Addition + Schedule Concern</div><div class='email-body'><p>Sarah, Marcus -</p><p>Our sustainability consultant has recommended adding a green roof system to the eastern half of the 6th-floor amenity deck. Our investors are enthusiastic about this - it supports our ESG goals and we believe it will be a strong marketing differentiator for the residential units.</p><p>I understand this wasn't in the original scope, but we'd like to move quickly. Can Meridian provide a design proposal and coordinate with StructurePro to confirm the structural implications? We'd like to keep this within the existing budget if possible.</p><p>Also - I'm hearing from our leasing team that the 2-week delay is making our retail tenants nervous. The lease-commencement date of April 1 hasn't changed. What's the realistic path to getting back on schedule?</p><p>Thanks,<br>David</p></div></div><div class='email'><div class='email-header'><strong>EMAIL 2</strong><br><strong>From:</strong> Marcus Rivera, Meridian Architecture<br><strong>To:</strong> David Park, Lakeshore Development Group<br><strong>CC:</strong> Sarah Chen; Tom Harmon; Priya Osei<br><strong>Date:</strong> June 17, 2025, 2:30 PM<br><strong>Subject:</strong> RE: Green Roof Addition + Schedule Concern</div><div class='email-body'><p>David -</p><p>Thanks for the heads-up on the green roof. A few things to flag:</p><ol><li><strong>Green roof scope</strong>: This would constitute a change to the Owner's program after SD approval, which falls under Additional Services per our agreement (&sect; 3.2). We'll need to issue a proposal for our design fees before we begin work. I'll also need to engage StructurePro - their original structural design assumed a standard ballasted roof assembly, so the additional dead load of a green roof system (typically 25-80 psf depending on intensive vs. extensive) will likely require them to verify and potentially reinforce the roof framing.</li><li><strong>Budget impact</strong>: The green roof itself is estimated at $185K-$220K per Harmon-Wells' preliminary number. Our additional design fees and StructurePro's review will be on top of that. This cannot be absorbed within the current $14.2M budget without cutting scope elsewhere.</li><li><strong>Schedule</strong>: Per the attached schedule, if we can get this approved and designed before July 15, the schedule impact is 0-2 weeks. After August 1, it becomes 3-5 weeks. Given that we're already 2 weeks behind, timing is critical. I recommend we schedule a decision meeting no later than June 27.</li><li><strong>Recovery options for the existing 2-week delay</strong>: Tom and I have discussed overlapping the L4-6 exterior enclosure with late-stage L3 enclosure work and adding a second MEP crew for floors 1-3. This could recover 1-1.5 weeks. Full recovery to the original February 27 date is unlikely without significant acceleration costs.</li></ol><p>I'll have our fee proposal to you by Thursday.</p><p>Best,<br>Marcus</p></div></div><div class='email'><div class='email-header'><strong>EMAIL 3</strong><br><strong>From:</strong> Tom Harmon, Harmon-Wells Construction<br><strong>To:</strong> Marcus Rivera, Meridian Architecture<br><strong>CC:</strong> David Park; Sarah Chen<br><strong>Date:</strong> June 18, 2025, 10:45 AM<br><strong>Subject:</strong> RE: Green Roof Addition + Schedule Concern</div><div class='email-body'><p>Marcus -</p><p>Wanted to loop you in on a separate issue. Our mechanical sub, AirFlow Systems, has submitted a claim for $47,000 in additional costs related to the soil remediation delay. They're arguing that their crew was mobilized and idle for 2 weeks while we waited for environmental clearance, and that their material prices increased during the delay.</p><p>I've reviewed their claim. The idle crew argument has some merit for about $18,000 (1 crew x 2 weeks), but the material escalation claim ($29,000) is not well documented - they haven't provided supplier invoices showing the price change.</p><p>Per A201 &sect; 15.1.4, claims must be supported with substantiating data. I've asked for documentation but wanted you aware since the Architect will need to review and certify any change order related to this.</p><p>Also - on the green roof: my estimator can have a detailed cost proposal by June 25 if you can get us a design basis document by June 23. We need to know extensive vs. intensive, drainage layer specs, and irrigation requirements to price it accurately.</p><p>-Tom</p></div></div><div class='email'><div class='email-header'><strong>EMAIL 4</strong><br><strong>From:</strong> Jennifer Walsh, PE - StructurePro Engineering<br><strong>To:</strong> Marcus Rivera, Meridian Architecture<br><strong>Date:</strong> June 19, 2025, 4:12 PM<br><strong>Subject:</strong> Additional Services Request - Soil Remediation Redesign + Green Roof</div><div class='email-body'><p>Marcus -</p><p>Two items:</p><ol><li><strong>Soil remediation redesign</strong>: As you know, the contaminated soil required us to redesign the foundation system from spread footings to a mat foundation over a portion of the garage level. This was approximately 60 hours of engineering time that was not in our original scope. Our contract with Meridian is a fixed fee of $92,000. We are requesting an additional $14,400 (60 hrs x $240/hr) for this work.<br><br>I want to note that our contract does not include redesign for unforeseen site conditions - the geotechnical report provided by the Owner's consultant at the start of design did not identify contamination.</li><li><strong>Green roof structural review</strong>: If the Owner proceeds with the green roof addition, we estimate 40-80 hours of analysis and potential reinforcement design depending on the system selected. We'd like to discuss our fee for this scope before committing resources.</li></ol><p>Please advise on both items. We've been carrying the remediation redesign costs since March and would like to resolve this promptly.</p><p>Thanks,<br>Jennifer</p></div></div><div class='email'><div class='email-header'><strong>EMAIL 5</strong><br><strong>From:</strong> David Park, Lakeshore Development Group<br><strong>To:</strong> Marcus Rivera, Meridian Architecture<br><strong>Date:</strong> June 20, 2025, 8:30 AM<br><strong>Subject:</strong> Budget Meeting + Stormwater Issue</div><div class='email-body'><p>Marcus -</p><p>One more thing. I received notice from the city that a revised stormwater management ordinance takes effect September 1, 2025. Our permit was issued under the old ordinance, but the city's letter suggests that any \"significant site modifications\" submitted after September 1 will need to comply with the new requirements. Does the green roof addition trigger this? Could it actually <em>help</em> with stormwater compliance?</p><p>I'd like to discuss all outstanding issues at a single meeting. Can we get everyone together the week of June 23?</p><p>-David</p></div></div>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "cs1-q1",
+      "number": 1,
+      "tag": "CO",
+      "difficulty": "M",
+      "stem": "The Owner has requested that Meridian design a green roof system for the 6th-floor amenity deck. Based on Document A, how should Marcus handle the compensation for this design work?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Include it as part of the Construction Administration basic service fee, since the project is already in the CA phase"
+        },
+        {
+          "letter": "B",
+          "text": "Notify the Owner that this is an Additional Service under &sect; 3.2, prepare a fee proposal based on hourly rates in Exhibit B, and obtain written authorization before beginning work"
+        },
+        {
+          "letter": "C",
+          "text": "Absorb the cost as part of Basic Services since sustainability consulting was listed in &sect; 3.2, even though it was \"Not Designated\""
+        },
+        {
+          "letter": "D",
+          "text": "Bill the Owner for the green roof design as a Reimbursable Expense under &sect; 5.3"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The green roof is a change to the Owner's program after SD approval. Document A, &sect; 3.2 explicitly designates \"services necessitated by changes in the Owner's program or budget after SD approval\" as Additional Services compensated at hourly rates per Exhibit B. Marcus must issue a fee proposal and obtain written authorization before beginning any design work on the green roof.",
+      "whyNot": {
+        "A": "The green roof is new scope, not part of CA basic services. CA covers administration of the existing design, not new design work.",
+        "C": "Although sustainability consulting is listed in &sect; 3.2, it was explicitly \"Not Designated\" - meaning it is not part of Basic Services. Green roof design is new scope regardless.",
+        "D": "Design services are professional fees, not reimbursable expenses. &sect; 5.3 covers printing, travel, and similar costs."
+      },
+      "crossRef": "Document A &sect; 3.2, &sect; 5.2 (Exhibit B rates)"
+    },
+    {
+      "id": "cs1-q2",
+      "number": 2,
+      "tag": "RK",
+      "difficulty": "H",
+      "stem": "StructurePro Engineering is requesting $14,400 for the foundation redesign caused by unforeseen soil contamination. Considering Documents A and C, what is the MOST appropriate course of action for Marcus?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Deny the request because StructurePro's fixed-fee contract should cover all structural engineering regardless of site conditions"
+        },
+        {
+          "letter": "B",
+          "text": "Pay StructurePro from Meridian's own fee since Meridian is responsible for coordinating consultants under &sect; 2.1"
+        },
+        {
+          "letter": "C",
+          "text": "Review the consultant agreement and, recognizing that the geotechnical report (an Owner-furnished service per &sect; 4.3) failed to identify the contamination, work with StructurePro to document the claim and present it to the Owner as an additional cost"
+        },
+        {
+          "letter": "D",
+          "text": "Instruct StructurePro to file a claim directly against the geotechnical engineer for the cost of redesign"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The geotechnical investigation was an Owner-furnished service (&sect; 4.3). That investigation failed to identify the contamination. StructurePro's original fixed fee was scoped based on the information available - the redesign from spread footings to a mat foundation was caused by an unforeseen condition that originated from inadequate Owner-furnished information. The Architect should help StructurePro document the claim and present it to the Owner.",
+      "whyNot": {
+        "A": "Fixed-fee contracts have defined scopes. Redesign for conditions not identified in the Owner's geotechnical report is outside that scope.",
+        "B": "Meridian coordinates consultants (&sect; 2.1), but coordination does not mean absorbing their costs for Owner-caused scope changes. &sect; 3.3 specifically provides for additional compensation when circumstances beyond the Architect's control require extra services.",
+        "D": "The contractual relationship is Architect-to-Consultant and Architect-to-Owner. StructurePro doesn't have standing to file directly against the Owner's geotechnical engineer."
+      },
+      "crossRef": "Document A &sect;&sect; 2.1, 3.3, 4.3; Document C Email 4"
+    },
+    {
+      "id": "cs1-q3",
+      "number": 3,
+      "tag": "PE",
+      "difficulty": "M",
+      "stem": "Based on Document B, what is the latest date by which the Owner must approve the green roof addition to minimize schedule impact?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "June 23, 2025"
+        },
+        {
+          "letter": "B",
+          "text": "July 15, 2025"
+        },
+        {
+          "letter": "C",
+          "text": "August 1, 2025"
+        },
+        {
+          "letter": "D",
+          "text": "September 1, 2025"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Document B's schedule note under PCO-007 states: \"0-2 weeks if approved before Jul 15\" vs. \"3-5 weeks if approved after Aug 1.\" July 15 is the threshold that minimizes schedule impact given the existing 2-week delay.",
+      "whyNot": {
+        "A": "June 23 is the meeting date Marcus proposed, not a design/approval deadline.",
+        "C": "After August 1, the impact increases to 3-5 weeks.",
+        "D": "September 1 is the stormwater ordinance date, not a green roof decision deadline."
+      },
+      "crossRef": "Document B, PCO-007 notes"
+    },
+    {
+      "id": "cs1-q4",
+      "number": 4,
+      "tag": "CO",
+      "difficulty": "H",
+      "stem": "Tom Harmon reports that the mechanical subcontractor, AirFlow Systems, has submitted a claim for $47,000 related to the soil remediation delay. Based on Documents B and C, which portion of the claim is MOST defensible, and what is the Architect's role?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The full $47,000 is defensible because any delay-related costs are the Owner's responsibility; the Architect should certify the full amount"
+        },
+        {
+          "letter": "B",
+          "text": "The $18,000 for idle crew time has merit but requires further documentation; the $29,000 material escalation lacks substantiation. The Architect should review all supporting data before certifying any change order amount"
+        },
+        {
+          "letter": "C",
+          "text": "Neither portion is defensible because the subcontractor's contract is with the GC, not the Owner; the Architect has no role in this dispute"
+        },
+        {
+          "letter": "D",
+          "text": "The Architect should refuse to get involved since &sect; 2.5 states the Architect is not responsible for construction means and methods"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The claim has two components. The $18,000 idle crew claim has merit (crew mobilized during remediation delay) but needs verification. The $29,000 material escalation is undocumented - per A201 &sect; 15.1.4, claims must be supported with substantiating data. The Architect's role is to review documentation and certify only what is substantiated.",
+      "whyNot": {
+        "A": "Certifying the full $47,000 without reviewing documentation violates the Architect's duty of independent review.",
+        "C": "While the subcontractor's contract is with the GC, the Architect reviews and certifies change orders for the Owner. The soil remediation was an Owner-risk event, so legitimate delay costs flow through.",
+        "D": "Section 2.5 relates to construction means/methods/safety - not to the Architect's role in reviewing claims and certifying payment."
+      },
+      "crossRef": "Document C Emails 3; AIA A201 &sect; 15.1.4; Document A &sect; 2.5"
+    },
+    {
+      "id": "cs1-q5",
+      "number": 5,
+      "tag": "WP",
+      "difficulty": "M",
+      "stem": "Marcus identifies several recovery strategies for the 2-week schedule delay. Based on Document B, which of the following strategies is MOST aligned with the critical path analysis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Accelerate the Interior Finishes for floors 1-3, since they have 2 weeks of float that could absorb the delay"
+        },
+        {
+          "letter": "B",
+          "text": "Overlap L4-6 exterior enclosure with late-stage L3 enclosure and add a second MEP crew, targeting recovery on critical-path activities"
+        },
+        {
+          "letter": "C",
+          "text": "Fast-track the Rooftop Amenity Construction since it has 1 week of float"
+        },
+        {
+          "letter": "D",
+          "text": "Defer the punchlist and closeout phase to after the retail tenant move-in date"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The critical path runs through Exterior Enclosure and MEP Rough-In - both have zero float. Overlapping L4-6 enclosure and adding a second MEP crew targets recovery on critical-path activities. Activities with float (Interior Finishes, Rooftop Amenity) cannot recover schedule because they don't control the completion date.",
+      "whyNot": {
+        "A": "Interior Finishes have float, meaning accelerating them doesn't recover the critical path.",
+        "C": "1 week of float on the Rooftop Amenity doesn't address the 2-week delay, and it's not on the critical path.",
+        "D": "Deferring punchlist doesn't eliminate the delay - it just shifts the problem and risks occupancy issues."
+      },
+      "crossRef": "Document B, Critical Path and Float Analysis"
+    },
+    {
+      "id": "cs1-q6",
+      "number": 6,
+      "tag": "RK",
+      "difficulty": "H",
+      "stem": "David Park's email (Document C, Email 5) raises the issue of a revised stormwater ordinance effective September 1, 2025. If the green roof addition is submitted as a \"significant site modification\" after that date, which outcome is MOST likely?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The entire project must be redesigned to comply with the new ordinance"
+        },
+        {
+          "letter": "B",
+          "text": "Only the green roof modification would need to comply with the new ordinance, potentially requiring additional civil engineering work by TerraForm and possibly affecting the site stormwater management system"
+        },
+        {
+          "letter": "C",
+          "text": "The project is fully grandfathered under the original permit regardless of any modifications"
+        },
+        {
+          "letter": "D",
+          "text": "The stormwater ordinance only applies to new projects, not modifications to permitted projects"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "When a permitted project submits modifications after a new ordinance takes effect, the modification itself typically triggers compliance review under the new requirements. The green roof would be a site modification involving stormwater characteristics. Only the modification scope would likely need to comply - not the entire project - but it could still require additional civil engineering and potentially help with compliance if the green roof reduces stormwater runoff.",
+      "whyNot": {
+        "A": "The existing permitted project is grandfathered; only modifications trigger new compliance.",
+        "C": "Grandfathering applies to the original permit, not to post-permit modifications.",
+        "D": "Most jurisdictions apply new ordinances to modifications of permitted projects, not only to entirely new projects."
+      },
+      "crossRef": "Document C Email 5; general regulatory knowledge"
+    },
+    {
+      "id": "cs1-q7",
+      "number": 7,
+      "tag": "RM",
+      "difficulty": "M",
+      "stem": "StructurePro has indicated that the green roof structural review could require 40-80 hours of engineering time (Document C, Email 4). As Project Manager, what is Marcus's FIRST step before engaging StructurePro on this work?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Instruct StructurePro to begin immediately to avoid schedule delays and negotiate the fee later"
+        },
+        {
+          "letter": "B",
+          "text": "Obtain the Owner's written authorization for the additional design fees (both Meridian's and StructurePro's) before directing StructurePro to begin work"
+        },
+        {
+          "letter": "C",
+          "text": "Ask StructurePro to perform the work at no additional cost as a goodwill gesture to maintain the client relationship"
+        },
+        {
+          "letter": "D",
+          "text": "Have Priya Osei, the Project Architect, perform the structural analysis in-house to save consultant fees"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Additional Services must be authorized by the Owner before the Architect directs consultants to begin work. Both Meridian's fee and StructurePro's fee for the green roof review need Owner approval. Beginning work without authorization creates a financial risk for the firm.",
+      "whyNot": {
+        "A": "Starting work and negotiating later exposes the firm to unpaid work if the Owner ultimately declines the green roof.",
+        "C": "Asking consultants to work for free is unprofessional and unsustainable.",
+        "D": "Structural analysis is outside the Architect's professional competency. The Project Architect is not a licensed structural engineer."
+      },
+      "crossRef": "Document A &sect;&sect; 3.1, 3.2, 5.2; Document C Email 4"
+    },
+    {
+      "id": "cs1-q8",
+      "number": 8,
+      "tag": "PE",
+      "difficulty": "E",
+      "stem": "Based on Documents A and B, the Construction Administration phase began on January 6, 2025. Under what circumstances would Meridian be entitled to additional compensation for CA services?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "If the construction phase exceeds 60 weeks for any reason"
+        },
+        {
+          "letter": "B",
+          "text": "If the CA phase exceeds 14 months through no fault of the Architect, compensation for time beyond 14 months would be at hourly rates per Exhibit B"
+        },
+        {
+          "letter": "C",
+          "text": "Only if the Owner formally requests additional CA services in writing"
+        },
+        {
+          "letter": "D",
+          "text": "The Architect is never entitled to additional CA compensation under a stipulated sum agreement"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Document A &sect; 11.1 explicitly states: if the CA phase exceeds 14 months through no fault of the Architect, compensation adjusts to hourly rates per Exhibit B for the overage period. CA started January 6, 2025 - 14 months = March 6, 2026. The current projected completion (March 13) already exceeds this by one week, and the green roof could extend it further.",
+      "whyNot": {
+        "A": "The trigger is 14 months, not 60 weeks, and only if the extension is not the Architect's fault.",
+        "C": "&sect; 11.1 is a contractual entitlement, not dependent on a separate request.",
+        "D": "&sect; 11.1 specifically provides for this adjustment in a stipulated sum agreement."
+      },
+      "crossRef": "Document A &sect; 11.1, &sect; 5.2; Document B projected dates"
+    },
+    {
+      "id": "cs1-q9",
+      "number": 9,
+      "tag": "CO",
+      "difficulty": "H",
+      "stem": "The Owner wants the green roof to stay within the existing $14.2M construction budget. Marcus has advised this is not feasible (Document C, Email 2). If the Owner insists on adding the green roof without a budget increase, what is the Architect's BEST course of action?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Refuse to design the green roof until the Owner increases the budget"
+        },
+        {
+          "letter": "B",
+          "text": "Design the green roof and reduce the quality of materials elsewhere in the project to offset the cost, without informing the Owner"
+        },
+        {
+          "letter": "C",
+          "text": "Document the Owner's instruction in writing, advise the Owner of the specific scope reductions needed to offset the $185K-$220K cost, present options with implications, and obtain the Owner's written direction before proceeding"
+        },
+        {
+          "letter": "D",
+          "text": "Proceed with the green roof design and let the contractor resolve the budget overrun through value engineering during construction"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The Architect's duty is to advise the Owner of the implications of their decisions. If the Owner insists on adding scope without increasing the budget, Marcus should document the instruction, quantify the necessary offsets, present options with trade-offs, and obtain written direction. This protects both the project and the Architect.",
+      "whyNot": {
+        "A": "Refusing to work is an overreaction - the Architect's role is to advise, not to dictate budget decisions.",
+        "B": "Reducing quality without Owner knowledge is a breach of professional responsibility.",
+        "D": "Pushing the budget problem to the contractor during construction creates adversarial relationships and may result in unacceptable substitutions."
+      },
+      "crossRef": "Document C Email 2; Document A &sect; 5.1"
+    },
+    {
+      "id": "cs1-q10",
+      "number": 10,
+      "tag": "WP",
+      "difficulty": "H",
+      "stem": "Considering all documents and the current project status, which combination of actions should Marcus prioritize at the June 23 meeting to protect both the project schedule and Meridian's contractual position?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Focus exclusively on the green roof decision since it has the largest potential schedule impact"
+        },
+        {
+          "letter": "B",
+          "text": "Present the green roof decision with a July 15 deadline, request Owner direction on StructurePro's $14,400 remediation claim, establish a review process for the AirFlow Systems claim, and flag the stormwater ordinance timeline as a decision driver - all documented in meeting minutes"
+        },
+        {
+          "letter": "C",
+          "text": "Defer all decisions to a later meeting to allow more time for analysis"
+        },
+        {
+          "letter": "D",
+          "text": "Recommend the Owner cancel the green roof addition to eliminate risk and focus entirely on schedule recovery"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "This answer addresses all converging issues with appropriate urgency and documentation. The July 15 deadline gives the Owner a clear decision point for the green roof. StructurePro's claim and the AirFlow claim both need formal processes. The stormwater ordinance creates a time-sensitivity that should influence the green roof timeline. Meeting minutes create the paper trail that protects everyone.",
+      "whyNot": {
+        "A": "Ignoring the other issues (StructurePro claim, AirFlow claim, stormwater) is incomplete project management.",
+        "C": "Deferring all decisions wastes the critical window before July 15 and allows the StructurePro and AirFlow issues to fester.",
+        "D": "Recommending cancellation of the green roof is the Owner's decision, not the Architect's. The PM should present options and risks."
+      },
+      "crossRef": "All documents; Document B schedule notes; Document C Emails 1-5"
+    }
+  ]
+}
